@@ -1,1 +1,250 @@
-"<!doctype html>\n<html lang=\"zh-CN\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>GitHub 免费福利指南 · 按功能分类</title>\n<meta name=\"description\" content=\"GitHub 免费商用素材、在线工具、本地 AI、Actions 定时任务、Pages 建站、Codespaces、学生包与避坑指南。\">\n<style>\n  :root{\n    --bg:#0d1117; --bg2:#161b22; --card:#1c2128; --line:#30363d;\n    --fg:#e6edf3; --fg2:#9198a1; --accent:#58a6ff; --accent2:#3fb950;\n    --warn:#d29922; --radius:14px;\n  }\n  @media (prefers-color-scheme: light){\n    :root{ --bg:#f6f8fa; --bg2:#fff; --card:#fff; --line:#d0d7de;\n           --fg:#1f2328; --fg2:#59636e; --accent:#0969da; --accent2:#1a7f37; --warn:#9a6700; }\n  }\n  *{box-sizing:border-box}\n  body{\n    margin:0; background:var(--bg); color:var(--fg);\n    font:16px/1.65 -apple-system,BlinkMacSystemFont,\"Segoe UI\",\"PingFang SC\",\"Hiragino Sans GB\",\"Microsoft YaHei\",sans-serif;\n    -webkit-font-smoothing:antialiased;\n  }\n  a{color:var(--accent); text-decoration:none}\n  a:hover{text-decoration:underline}\n  .wrap{max-width:1080px; margin:0 auto; padding:0 20px}\n\n  header{padding:56px 0 32px; text-align:center; border-bottom:1px solid var(--line)}\n  h1{font-size:clamp(26px,4vw,40px); line-height:1.25; margin:0 0 14px; letter-spacing:-.5px}\n  h1 .grad{background:linear-gradient(90deg,#58a6ff,#3fb950,#d29922); -webkit-background-clip:text; background-clip:text; color:transparent}\n  .sub{color:var(--fg2); max-width:640px; margin:0 auto 22px; font-size:15px}\n  .stats{display:flex; gap:10px; justify-content:center; flex-wrap:wrap}\n  .stat{background:var(--bg2); border:1px solid var(--line); border-radius:999px; padding:6px 14px; font-size:13px; color:var(--fg2)}\n  .stat b{color:var(--fg)}\n\n  .toolbar{display:flex; gap:12px; align-items:center; flex-wrap:wrap; margin:28px 0 22px}\n  #q{\n    flex:1; min-width:220px; padding:11px 14px; border-radius:10px; font-size:15px;\n    background:var(--bg2); border:1px solid var(--line); color:var(--fg); outline:none;\n  }\n  #q:focus{border-color:var(--accent); box-shadow:0 0 0 3px rgba(88,166,255,.15)}\n  .pills{display:flex; gap:8px; flex-wrap:wrap}\n  .pill{\n    padding:7px 13px; border-radius:999px; font-size:13px; cursor:pointer; user-select:none;\n    background:var(--bg2); border:1px solid var(--line); color:var(--fg2); transition:.15s;\n  }\n  .pill:hover{border-color:var(--accent); color:var(--fg)}\n  .pill.on{background:var(--accent); border-color:var(--accent); color:#fff}\n\n  .grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:16px; padding-bottom:32px}\n  .card{\n    background:var(--card); border:1px solid var(--line); border-radius:var(--radius);\n    padding:20px; transition:.18s; position:relative; overflow:hidden;\n  }\n  .card:hover{transform:translateY(-2px); border-color:var(--accent); box-shadow:0 8px 24px rgba(0,0,0,.18)}\n  .card .no{position:absolute; right:14px; top:10px; font-size:34px; font-weight:800; color:var(--line); line-height:1}\n  .card h3{margin:0 0 8px; font-size:17px; display:flex; align-items:center; gap:8px}\n  .card p{margin:0 0 12px; font-size:14px; color:var(--fg2); min-height:44px}\n  .tags{display:flex; gap:6px; flex-wrap:wrap; margin-bottom:12px}\n  .tag{font-size:11px; padding:2px 8px; border-radius:6px; background:var(--bg2); border:1px solid var(--line); color:var(--fg2)}\n  .tag.free{color:var(--accent2); border-color:rgba(63,185,80,.4)}\n  .card .links{display:flex; gap:14px; font-size:13px; flex-wrap:wrap}\n  .card ul.ds{list-style:none; margin:0 0 12px; padding:0; border-top:1px solid var(--line)}\n  .card ul.ds li{display:flex; justify-content:space-between; align-items:baseline; gap:10px;\n                 padding:6px 0; border-bottom:1px solid var(--line); font-size:13px}\n  .card ul.ds a{color:var(--fg); text-decoration:none}\n  .card ul.ds a:hover{color:var(--accent)}\n  .card ul.ds .lic{color:var(--fg2); font-size:11px; white-space:nowrap}\n  .card ul.ds .cn{color:var(--fg2); font-size:11px; margin-left:6px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}\n  .card ul.ds .rt{display:flex; align-items:baseline; gap:8px; white-space:nowrap; flex-wrap:nowrap}\n  .card ul.ds .use{font-size:10px; padding:1px 5px; border-radius:6px; border:1px solid var(--line); color:var(--fg2); white-space:nowrap}\n  .card ul.ds a.dl{color:var(--accent); font-size:12px; text-decoration:none; opacity:.85; margin-left:2px}\n  .card ul.ds a.dl:hover{color:var(--accent); opacity:1}\n  footer .fine{color:var(--fg2); font-size:11.5px; margin:6px 0 0}\n\n  section.table-wrap{padding:8px 0 40px}\n  h2{font-size:22px; margin:36px 0 14px}\n  table{width:100%; border-collapse:collapse; font-size:14px; background:var(--card); border-radius:10px; overflow:hidden}\n  th,td{padding:10px 12px; text-align:left; border-bottom:1px solid var(--line)}\n  th{background:var(--bg2); font-weight:600; color:var(--fg2); font-size:13px}\n  tr:last-child td{border-bottom:none}\n\n  .note{\n    background:var(--bg2); border-left:3px solid var(--warn); border-radius:0 10px 10px 0;\n    padding:14px 18px; font-size:14px; color:var(--fg2); margin:20px 0;\n  }\n  .note b{color:var(--fg)}\n\n  footer{border-top:1px solid var(--line); padding:28px 0 48px; color:var(--fg2); font-size:13px; text-align:center}\n  footer a{color:var(--fg2); text-decoration:underline}\n  .empty{grid-column:1/-1; text-align:center; color:var(--fg2); padding:40px 0}\n  @media (max-width:640px){\n    header{padding:36px 0 24px}\n    .card p{min-height:auto}\n  }\n</style>\n</head>\n<body>\n<header>\n  <div class=\"wrap\">\n    <h1>GitHub <span class=\"grad\">免费福利</span>指南</h1>\n    <p class=\"sub\">\n      按功能分组，只回答一件事：<b>你想干什么</b>。<br>\n      找资源 · 用工具 · 用 AI · 自动化与上线 · 省钱避坑 · 其他（暂时归不了类的）—— 每条资源实测可达，每个素材附许可证。\n    </p>\n    <div class=\"stats\">\n      <span class=\"stat\"><b>21</b> 组分类</span>\n      <span class=\"stat\"><b>200</b> 个图标已入库</span>\n      <span class=\"stat\"><b id=\"stat-datasets\">5</b> 个开源数据集</span>\n      <span class=\"stat\"><b>325</b> 个精选项目</span>\n    </div>\n  </div>\n</header>\n\n<main class=\"wrap\">\n  <div class=\"toolbar\">\n    <input id=\"q\" type=\"search\" placeholder=\"搜索：图标 / 定时任务 / 建站 / 学生 / 额度 …\" aria-label=\"搜索\">\n    <div class=\"pills\" id=\"pills\"></div>\n  </div>\n\n  <div class=\"grid\" id=\"grid\"></div>\n\n  <section class=\"table-wrap\">\n    <h2>免费额度速查</h2>\n    <table>\n      <thead>\n        <tr><th>资源</th><th>免费额度</th><th>关键限制</th></tr>\n      </thead>\n      <tbody>\n        <tr><td>Actions（公开仓库）</td><td>不限时长</td><td>单 job ≤ 6 小时</td></tr>\n        <tr><td>Actions（私有仓库）</td><td>2,000 分钟/月</td><td>macOS 按 10× 计费</td></tr>\n        <tr><td>Pages</td><td>1 GB 站点 / 100 GB 流量月</td><td>10 次构建/小时，仅静态</td></tr>\n        <tr><td>Codespaces</td><td>120 core-hours + 15 GB-month</td><td>空闲 30 分钟自动停</td></tr>\n        <tr><td>仓库</td><td>无限</td><td>单文件 100 MB</td></tr>\n        <tr><td>Copilot</td><td>Free 档有限次数</td><td>学生/维护者可全免</td></tr>\n      </tbody>\n    </table>\n    <div class=\"note\">\n      <b>数字会变。</b> 下单前请以 <a href=\"https://docs.github.com/billing\" target=\"_blank\" rel=\"noopener\">GitHub 官方计费文档</a> 为准。\n      另外 <b>cron 一律是 UTC</b>，北京时间 08:00 要写 <code>0 0 * * *</code>。\n    </div>\n  </section>\n</main>\n\n<footer>\n  <div class=\"wrap\">\n    <p>\n      内容依据抖音视频《GitHub 白嫖指南》公开索引做工程化重建 · 素材许可：MIT / ISC / OFL-1.1<br>\n      <a id=\"repo\" href=\"https://github.com/xushan628/github-free-guide\" target=\"_blank\" rel=\"noopener\">仓库源码</a> ·\n      <a href=\"https://xushan628.github.io/open-data-atlas/\" target=\"_blank\" rel=\"noopener\">姊妹项目 · Open Data Atlas</a> ·\n      <a href=\"https://github.com/xushan628/github-free-guide/blob/main/docs/link-check.md\">外链体检报告</a> ·\n      <a href=\"./disclaimer.html\">免责声明与版权说明</a>\n    </p>\n    <p class=\"fine\">用法标注：<b>可商用·保留署名</b>（MIT/Apache/BSD）· <b>可商用·需开源</b>（GPL/AGPL）· <b>商用请先联系作者</b>（无 LICENSE / 条款不明）——拿不准就一律先问作者。</p>\n    <p class=\"fine\">本站仅做索引：不托管、不镜像、不代下任何第三方代码；<b>「⬇︎」直接跳到各项目官方 Releases</b>，版权归原作者。</p>\n  </div>\n</footer>\n\n<!-- BEGIN GENERATED: atlas-items -->\n<script id=\"atlas-datasets\" type=\"application/json\">[{\"name\":\"The Well 物理模拟数据集\",\"license\":\"BSD-3-Clause\",\"repo_url\":\"https://github.com/PolymathicAI/the_well\"},{\"name\":\"chinese-poetry 中华古典诗歌\",\"license\":\"MIT\",\"repo_url\":\"https://github.com/chinese-poetry/chinese-poetry\"},{\"name\":\"countries-states-cities-database\",\"license\":\"ODbL-1.0\",\"repo_url\":\"https://github.com/dr5hn/countries-states-cities-database\"},{\"name\":\"exercises-dataset 健身动作库\",\"license\":\"见 LICENSE\",\"repo_url\":\"https://github.com/hasaneyldrm/exercises-dataset\"},{\"name\":\"word-atlas 词光·文字图集\",\"license\":\"见 LICENSE\",\"repo_url\":\"https://github.com/designfuchen/word-atlas\"}]</script>\n<!-- END GENERATED: atlas-items -->\n\n<script src=\"./data/c01.js\"></script>\n<script src=\"./data/c02.js\"></script>\n<script src=\"./data/c03.js\"></script>\n<script src=\"./data/c04.js\"></script>\n<script src=\"./data/c05.js\"></script>\n<script src=\"./data/c06.js\"></script>\n<script src=\"./data/c07.js\"></script>\n<script src=\"./data/c08.js\"></script>\n<script src=\"./data/c09.js\"></script>\n<script src=\"./data/c10.js\"></script>\n<script src=\"./data/c11.js\"></script>\n<script src=\"./data/c12.js\"></script>\n<script src=\"./data/c13.js\"></script>\n<script src=\"./data/c14.js\"></script>\n<script src=\"./data/c15.js\"></script>\n<script src=\"./data/c16.js\"></script>\n<script src=\"./data/c17.js\"></script>\n<script src=\"./data/c18.js\"></script>\n<script src=\"./data/c19.js\"></script>\n<script src=\"./data/c20.js\"></script>\n<script src=\"./data/c21.js\"></script>\n<script>\n(function(){\n  const REPO = \"https://github.com/xushan628/github-free-guide\";\n  document.getElementById(\"repo\").href = REPO;\n\n      const DATA = window.__D;\n\n\n  // ---- 数据集数量来自生成块（scripts/sync_atlas.py 写入），保证与 datasets.json 不漂移 ----\n  (function () {\n    let rows = [];\n    try { rows = JSON.parse(document.getElementById(\"atlas-datasets\").textContent.trim() || \"[]\"); } catch (e) { rows = []; }\n    const el = document.getElementById(\"stat-datasets\");\n    if (el && Array.isArray(rows) && rows.length) el.textContent = rows.length;\n  })();\n\n  const grid = document.getElementById(\"grid\");\n  const pills = document.getElementById(\"pills\");\n  const q = document.getElementById(\"q\");\n  let activeCat = \"全部\";\n\n  const cats = [\"全部\", ...new Set(DATA.map(d => d.cat))];\n  cats.forEach(c => {\n    const b = document.createElement(\"button\");\n    b.className = \"pill\" + (c === \"全部\" ? \" on\" : \"\");\n    b.textContent = c;\n    b.onclick = () => {\n      activeCat = c;\n      [...pills.children].forEach(x => x.classList.toggle(\"on\", x.textContent === c));\n      render();\n    };\n    pills.appendChild(b);\n  });\n\n  function esc(s){ return String(s).replace(/[&<>\"]/g, m => ({\"&\":\"&amp;\",\"<\":\"&lt;\",\">\":\"&gt;\",'\"':\"&quot;\"}[m])); }\n\n  function render(){\n    const kw = q.value.trim().toLowerCase();\n    const rows = DATA.filter(d => {\n      if (activeCat !== \"全部\" && d.cat !== activeCat) return false;\n      if (!kw) return true;\n      return (d.title + d.desc + d.cat + d.tags.join(\" \")).toLowerCase().includes(kw);\n    });\n    if (!rows.length){\n      grid.innerHTML = '<div class=\"empty\">没有匹配的结果，换个关键词试试。</div>';\n      return;\n    }\n    grid.innerHTML = rows.map(d => `\n      <article class=\"card\">\n        <span class=\"no\">${d.no}</span>\n        <h3>${d.icon} ${esc(d.title)}</h3>\n        <p>${esc(d.desc)}</p>\n        <div class=\"tags\">${d.tags.map(t => `<span class=\"tag${/MIT|ISC|OFL|免|0 元|已下载/.test(t) ? \" free\" : \"\"}">${esc(t)}</span>`).join(\"\")}</div>\n        ${Array.isArray(d.items) && d.items.length ? `<ul class=\"ds\">${d.items.map(it => `<li><a href=\"${esc(it.repo_url)}\" target=\"_blank\" rel=\"noopener\">${esc(it.name)}</a>${it.cn?`<span class=\"cn\">${esc(it.cn)}</span>`:\"\"}<span class=\"rt\"><a class=\"dl\" href=\"${esc(it.dl||it.repo_url+'/releases')}\" target=\"_blank\" rel=\"noopener\" title=\"${it.ver?('下载 '+esc(it.ver)):'去 Releases 页'}\">下载</a><span class=\"lic\">${esc(it.license)}</span>${it.use?`<span class=\"use\">${esc(it.use)}</span>`:\"\"}</span></li>`).join(\"\")}</ul>` : \"\"}\n        <div class=\"links\">${d.links.map(([t,u]) => `<a href=\"${esc(u)}\" target=\"_blank\" rel=\"noopener\">${esc(t)}</a>`).join(\"\")}</div>\n      </article>`).join(\"\");\n  }\n\n  // 第 9 类由数据块生成、在第 10 类之后 push，这里按编号统一排序\n  DATA.sort((a, b) => Number(a.no) - Number(b.no));\n\n  q.addEventListener(\"input\", render);\n  render();\n})();\n</script>\n</body>\n</html>"
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GitHub 免费福利指南 · 按功能分类</title>
+<meta name="description" content="GitHub 免费商用素材、在线工具、本地 AI、Actions 定时任务、Pages 建站、Codespaces、学生包与避坑指南。">
+<style>
+  :root{
+    --bg:#0d1117; --bg2:#161b22; --card:#1c2128; --line:#30363d;
+    --fg:#e6edf3; --fg2:#9198a1; --accent:#58a6ff; --accent2:#3fb950;
+    --warn:#d29922; --radius:14px;
+  }
+  @media (prefers-color-scheme: light){
+    :root{ --bg:#f6f8fa; --bg2:#fff; --card:#fff; --line:#d0d7de;
+           --fg:#1f2328; --fg2:#59636e; --accent:#0969da; --accent2:#1a7f37; --warn:#9a6700; }
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--fg);
+    font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent); text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1080px; margin:0 auto; padding:0 20px}
+
+  header{padding:56px 0 32px; text-align:center; border-bottom:1px solid var(--line)}
+  h1{font-size:clamp(26px,4vw,40px); line-height:1.25; margin:0 0 14px; letter-spacing:-.5px}
+  h1 .grad{background:linear-gradient(90deg,#58a6ff,#3fb950,#d29922); -webkit-background-clip:text; background-clip:text; color:transparent}
+  .sub{color:var(--fg2); max-width:640px; margin:0 auto 22px; font-size:15px}
+  .stats{display:flex; gap:10px; justify-content:center; flex-wrap:wrap}
+  .stat{background:var(--bg2); border:1px solid var(--line); border-radius:999px; padding:6px 14px; font-size:13px; color:var(--fg2)}
+  .stat b{color:var(--fg)}
+
+  .toolbar{display:flex; gap:12px; align-items:center; flex-wrap:wrap; margin:28px 0 22px}
+  #q{
+    flex:1; min-width:220px; padding:11px 14px; border-radius:10px; font-size:15px;
+    background:var(--bg2); border:1px solid var(--line); color:var(--fg); outline:none;
+  }
+  #q:focus{border-color:var(--accent); box-shadow:0 0 0 3px rgba(88,166,255,.15)}
+  .pills{display:flex; gap:8px; flex-wrap:wrap}
+  .pill{
+    padding:7px 13px; border-radius:999px; font-size:13px; cursor:pointer; user-select:none;
+    background:var(--bg2); border:1px solid var(--line); color:var(--fg2); transition:.15s;
+  }
+  .pill:hover{border-color:var(--accent); color:var(--fg)}
+  .pill.on{background:var(--accent); border-color:var(--accent); color:#fff}
+
+  .grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:16px; padding-bottom:32px}
+  .card{
+    background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+    padding:20px; transition:.18s; position:relative; overflow:hidden;
+  }
+  .card:hover{transform:translateY(-2px); border-color:var(--accent); box-shadow:0 8px 24px rgba(0,0,0,.18)}
+  .card .no{position:absolute; right:14px; top:10px; font-size:34px; font-weight:800; color:var(--line); line-height:1}
+  .card h3{margin:0 0 8px; font-size:17px; display:flex; align-items:center; gap:8px}
+  .card p{margin:0 0 12px; font-size:14px; color:var(--fg2); min-height:44px}
+  .tags{display:flex; gap:6px; flex-wrap:wrap; margin-bottom:12px}
+  .tag{font-size:11px; padding:2px 8px; border-radius:6px; background:var(--bg2); border:1px solid var(--line); color:var(--fg2)}
+  .tag.free{color:var(--accent2); border-color:rgba(63,185,80,.4)}
+  .card .links{display:flex; gap:14px; font-size:13px; flex-wrap:wrap}
+  .card ul.ds{list-style:none; margin:0 0 12px; padding:0; border-top:1px solid var(--line)}
+  .card ul.ds li{display:flex; justify-content:space-between; align-items:baseline; gap:10px;
+                 padding:6px 0; border-bottom:1px solid var(--line); font-size:13px}
+  .card ul.ds a{color:var(--fg); text-decoration:none}
+  .card ul.ds a:hover{color:var(--accent)}
+  .card ul.ds .lic{color:var(--fg2); font-size:11px; white-space:nowrap}
+  .card ul.ds .cn{color:var(--fg2); font-size:11px; margin-left:6px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+  .card ul.ds .rt{display:flex; align-items:baseline; gap:8px; white-space:nowrap; flex-wrap:nowrap}
+  .card ul.ds .use{font-size:10px; padding:1px 5px; border-radius:6px; border:1px solid var(--line); color:var(--fg2); white-space:nowrap}
+  .card ul.ds a.dl{color:var(--accent); font-size:12px; text-decoration:none; opacity:.85; margin-left:2px}
+  .card ul.ds a.dl:hover{color:var(--accent); opacity:1}
+  footer .fine{color:var(--fg2); font-size:11.5px; margin:6px 0 0}
+
+  section.table-wrap{padding:8px 0 40px}
+  h2{font-size:22px; margin:36px 0 14px}
+  table{width:100%; border-collapse:collapse; font-size:14px; background:var(--card); border-radius:10px; overflow:hidden}
+  th,td{padding:10px 12px; text-align:left; border-bottom:1px solid var(--line)}
+  th{background:var(--bg2); font-weight:600; color:var(--fg2); font-size:13px}
+  tr:last-child td{border-bottom:none}
+
+  .note{
+    background:var(--bg2); border-left:3px solid var(--warn); border-radius:0 10px 10px 0;
+    padding:14px 18px; font-size:14px; color:var(--fg2); margin:20px 0;
+  }
+  .note b{color:var(--fg)}
+
+  footer{border-top:1px solid var(--line); padding:28px 0 48px; color:var(--fg2); font-size:13px; text-align:center}
+  footer a{color:var(--fg2); text-decoration:underline}
+  .empty{grid-column:1/-1; text-align:center; color:var(--fg2); padding:40px 0}
+  @media (max-width:640px){
+    header{padding:36px 0 24px}
+    .card p{min-height:auto}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>GitHub <span class="grad">免费福利</span>指南</h1>
+    <p class="sub">
+      按功能分组，只回答一件事：<b>你想干什么</b>。<br>
+      找资源 · 用工具 · 用 AI · 自动化与上线 · 省钱避坑 · 其他（暂时归不了类的）—— 每条资源实测可达，每个素材附许可证。
+    </p>
+    <div class="stats">
+      <span class="stat"><b>21</b> 组分类</span>
+      <span class="stat"><b>200</b> 个图标已入库</span>
+      <span class="stat"><b id="stat-datasets">5</b> 个开源数据集</span>
+      <span class="stat"><b>325</b> 个精选项目</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="toolbar">
+    <input id="q" type="search" placeholder="搜索：图标 / 定时任务 / 建站 / 学生 / 额度 …" aria-label="搜索">
+    <div class="pills" id="pills"></div>
+  </div>
+
+  <div class="grid" id="grid"></div>
+
+  <section class="table-wrap">
+    <h2>免费额度速查</h2>
+    <table>
+      <thead>
+        <tr><th>资源</th><th>免费额度</th><th>关键限制</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Actions（公开仓库）</td><td>不限时长</td><td>单 job ≤ 6 小时</td></tr>
+        <tr><td>Actions（私有仓库）</td><td>2,000 分钟/月</td><td>macOS 按 10× 计费</td></tr>
+        <tr><td>Pages</td><td>1 GB 站点 / 100 GB 流量月</td><td>10 次构建/小时，仅静态</td></tr>
+        <tr><td>Codespaces</td><td>120 core-hours + 15 GB-month</td><td>空闲 30 分钟自动停</td></tr>
+        <tr><td>仓库</td><td>无限</td><td>单文件 100 MB</td></tr>
+        <tr><td>Copilot</td><td>Free 档有限次数</td><td>学生/维护者可全免</td></tr>
+      </tbody>
+    </table>
+    <div class="note">
+      <b>数字会变。</b> 下单前请以 <a href="https://docs.github.com/billing" target="_blank" rel="noopener">GitHub 官方计费文档</a> 为准。
+      另外 <b>cron 一律是 UTC</b>，北京时间 08:00 要写 <code>0 0 * * *</code>。
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>
+      内容依据抖音视频《GitHub 白嫖指南》公开索引做工程化重建 · 素材许可：MIT / ISC / OFL-1.1<br>
+      <a id="repo" href="https://github.com/xushan628/github-free-guide" target="_blank" rel="noopener">仓库源码</a> ·
+      <a href="https://xushan628.github.io/open-data-atlas/" target="_blank" rel="noopener">姊妹项目 · Open Data Atlas</a> ·
+      <a href="https://github.com/xushan628/github-free-guide/blob/main/docs/link-check.md">外链体检报告</a> ·
+      <a href="./disclaimer.html">免责声明与版权说明</a>
+    </p>
+    <p class="fine">用法标注：<b>可商用·保留署名</b>（MIT/Apache/BSD）· <b>可商用·需开源</b>（GPL/AGPL）· <b>商用请先联系作者</b>（无 LICENSE / 条款不明）——拿不准就一律先问作者。</p>
+    <p class="fine">本站仅做索引：不托管、不镜像、不代下任何第三方代码；<b>「⬇︎」直接跳到各项目官方 Releases</b>，版权归原作者。</p>
+  </div>
+</footer>
+
+<!-- BEGIN GENERATED: atlas-items -->
+<script id="atlas-datasets" type="application/json">[{"name":"The Well 物理模拟数据集","license":"BSD-3-Clause","repo_url":"https://github.com/PolymathicAI/the_well"},{"name":"chinese-poetry 中华古典诗歌","license":"MIT","repo_url":"https://github.com/chinese-poetry/chinese-poetry"},{"name":"countries-states-cities-database","license":"ODbL-1.0","repo_url":"https://github.com/dr5hn/countries-states-cities-database"},{"name":"exercises-dataset 健身动作库","license":"见 LICENSE","repo_url":"https://github.com/hasaneyldrm/exercises-dataset"},{"name":"word-atlas 词光·文字图集","license":"见 LICENSE","repo_url":"https://github.com/designfuchen/word-atlas"}]</script>
+<!-- END GENERATED: atlas-items -->
+
+<script src="./data/c01.js"></script>
+<script src="./data/c02.js"></script>
+<script src="./data/c03.js"></script>
+<script src="./data/c04.js"></script>
+<script src="./data/c05.js"></script>
+<script src="./data/c06.js"></script>
+<script src="./data/c07.js"></script>
+<script src="./data/c08.js"></script>
+<script src="./data/c09.js"></script>
+<script src="./data/c10.js"></script>
+<script src="./data/c11.js"></script>
+<script src="./data/c12.js"></script>
+<script src="./data/c13.js"></script>
+<script src="./data/c14.js"></script>
+<script src="./data/c15.js"></script>
+<script src="./data/c16.js"></script>
+<script src="./data/c17.js"></script>
+<script src="./data/c18.js"></script>
+<script src="./data/c19.js"></script>
+<script src="./data/c20.js"></script>
+<script src="./data/c21.js"></script>
+<script>
+(function(){
+  const REPO = "https://github.com/xushan628/github-free-guide";
+  document.getElementById("repo").href = REPO;
+
+      const DATA = window.__D;
+
+
+  // ---- 数据集数量来自生成块（scripts/sync_atlas.py 写入），保证与 datasets.json 不漂移 ----
+  (function () {
+    let rows = [];
+    try { rows = JSON.parse(document.getElementById("atlas-datasets").textContent.trim() || "[]"); } catch (e) { rows = []; }
+    const el = document.getElementById("stat-datasets");
+    if (el && Array.isArray(rows) && rows.length) el.textContent = rows.length;
+  })();
+
+  const grid = document.getElementById("grid");
+  const pills = document.getElementById("pills");
+  const q = document.getElementById("q");
+  let activeCat = "全部";
+
+  const cats = ["全部", ...new Set(DATA.map(d => d.cat))];
+  cats.forEach(c => {
+    const b = document.createElement("button");
+    b.className = "pill" + (c === "全部" ? " on" : "");
+    b.textContent = c;
+    b.onclick = () => {
+      activeCat = c;
+      [...pills.children].forEach(x => x.classList.toggle("on", x.textContent === c));
+      render();
+    };
+    pills.appendChild(b);
+  });
+
+  function esc(s){ return String(s).replace(/[&<>"]/g, m => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m])); }
+
+  function render(){
+    const kw = q.value.trim().toLowerCase();
+    const rows = DATA.filter(d => {
+      if (activeCat !== "全部" && d.cat !== activeCat) return false;
+      if (!kw) return true;
+      return (d.title + d.desc + d.cat + d.tags.join(" ")).toLowerCase().includes(kw);
+    });
+    if (!rows.length){
+      grid.innerHTML = '<div class="empty">没有匹配的结果，换个关键词试试。</div>';
+      return;
+    }
+    grid.innerHTML = rows.map(d => `
+      <article class="card">
+        <span class="no">${d.no}</span>
+        <h3>${d.icon} ${esc(d.title)}</h3>
+        <p>${esc(d.desc)}</p>
+        <div class="tags">${d.tags.map(t => `<span class="tag${/MIT|ISC|OFL|免|0 元|已下载/.test(t) ? " free" : ""}">${esc(t)}</span>`).join("")}</div>
+        ${Array.isArray(d.items) && d.items.length ? `<ul class="ds">${d.items.map(it => `<li><a href="${esc(it.repo_url)}" target="_blank" rel="noopener">${esc(it.name)}</a>${it.cn?`<span class="cn">${esc(it.cn)}</span>`:""}<span class="rt"><a class="dl" href="${esc(it.dl||it.repo_url+'/releases')}" target="_blank" rel="noopener" title="${it.ver?('下载 '+esc(it.ver)):'去 Releases 页'}">下载</a><span class="lic">${esc(it.license)}</span>${it.use?`<span class="use">${esc(it.use)}</span>`:""}</span></li>`).join("")}</ul>` : ""}
+        <div class="links">${d.links.map(([t,u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`).join("")}</div>
+      </article>`).join("");
+  }
+
+  // 第 9 类由数据块生成、在第 10 类之后 push，这里按编号统一排序
+  DATA.sort((a, b) => Number(a.no) - Number(b.no));
+
+  q.addEventListener("input", render);
+  render();
+})();
+</script>
+</body>
+</html>
