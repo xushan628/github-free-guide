@@ -1,7 +1,7 @@
 window.__D = window.__D || [];
 window.__D.push({ no:"6", cat:"视听", icon:"🎬", title:"视频剪辑 / 录屏 / 合成",
       desc:"录屏、无损剪、自动合成短视频、球路追踪。",
-      tags:["22 个"],
+      tags:["23 个"],
       items:[
         {name:"OBS Studio", license:"GPL-2.0", repo_url:"https://github.com/obsproject/obs-studio", dl:"https://github.com/obsproject/obs-studio/releases", use:"可商用·需开源", cn:"录屏直播"},
         {name:"LosslessCut", license:"GPL-2.0", repo_url:"https://github.com/mifi/lossless-cut", dl:"https://github.com/mifi/lossless-cut/releases", use:"可商用·需开源", cn:"无损剪切"},
@@ -28,5 +28,6 @@ window.__D.push({ no:"6", cat:"视听", icon:"🎬", title:"视频剪辑 / 录�
         {name:"SubtitleEdit/subtitleedit", license:"MIT", repo_url:"https://github.com/SubtitleEdit/subtitleedit", dl:"https://github.com/SubtitleEdit/subtitleedit/releases", use:"可商用·保留署名", cn:"开源桌面字幕编辑器"},
         {name:"mltframework/shotcut", license:"GPL-3.0", repo_url:"https://github.com/mltframework/shotcut", dl:"https://github.com/mltframework/shotcut/releases", use:"可商用·需开源", cn:"跨平台开源桌面视频剪辑"},
         {name:"Augani/openreel-video", license:"MIT", repo_url:"https://github.com/Augani/openreel-video", use:"可商用·保留署名", cn:"浏览器端开源 CapCut 替代剪辑"},
+        {name:"ArcReel", license:"AGPL-3.0", repo_url:"https://github.com/ArcReel/ArcReel", use:"可商用·需开源", cn:"小说剧本转分镜视频草稿"},
       ],
       links:[["仓库根目录", "https://github.com/xushan628/github-free-guide/tree/main"]] });
