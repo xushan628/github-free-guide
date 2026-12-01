@@ -1,7 +1,7 @@
 window.__D = window.__D || [];
 window.__D.push({ no:"2", cat:"学习", icon:"📚", title:"学习 / 教材 / 知识库",
       desc:"从零学 AI、找教材、背古诗、刷考公、刷网课。",
-      tags:["12 个"],
+      tags:["13 个"],
       items:[
         {name:"microsoft/AI-For-Beginners", license:"MIT", repo_url:"https://github.com/microsoft/AI-For-Beginners", dl:"https://github.com/microsoft/AI-For-Beginners/releases", use:"可商用·保留署名", cn:"微软 AI 课程"},
         {name:"ChinaTextbook", license:"无 LICENSE", repo_url:"https://github.com/TapXWorld/ChinaTextbook", dl:"https://github.com/TapXWorld/ChinaTextbook/releases", use:"商用请先联系作者", cn:"教材 PDF 合集"},
@@ -14,6 +14,7 @@ window.__D.push({ no:"2", cat:"学习", icon:"📚", title:"学习 / 教材 / �
         {name:"gongkao-zhenti-knowledge", license:"MIT", repo_url:"https://github.com/36hxqw/gongkao-zhenti-knowledge", dl:"https://github.com/36hxqw/gongkao-zhenti-knowledge/releases", use:"可商用·保留署名", cn:"公考真题题库"},
         {name:"OCS 网课助手", license:"MIT", repo_url:"https://github.com/ocsjs/ocsjs", dl:"https://github.com/ocsjs/ocsjs/releases", use:"可商用·保留署名", cn:"网课自动播放"},
         {name:"codecrafters-io/build-your-own-x", license:"无 LICENSE", repo_url:"https://github.com/codecrafters-io/build-your-own-x", dl:"https://github.com/codecrafters-io/build-your-own-x/releases", use:"商用请先联系作者", cn:"从零复刻你喜欢的技术来掌握编程"},
-        {name:"Immortal-Protocols/lastbook", license:"MIT", repo_url:"https://github.com/Immortal-Protocols/lastbook", dl:"https://github.com/Immortal-Protocols/lastbook/releases", use:"可商用·保留署名", cn:"离线知识 AI"}
+        {name:"Immortal-Protocols/lastbook", license:"MIT", repo_url:"https://github.com/Immortal-Protocols/lastbook", dl:"https://github.com/Immortal-Protocols/lastbook/releases", use:"可商用·保留署名", cn:"离线知识 AI"},
+        {name:"labmlai/annotated DL Papers", license:"MIT", repo_url:"https://github.com/labmlai/annotated_deep_learning_paper_implementations", use:"可商用·保留署名", cn:"深度学习论文逐行实现教程"},
       ],
       links:[["仓库根目录", "https://github.com/xushan628/github-free-guide/tree/main"]] });
