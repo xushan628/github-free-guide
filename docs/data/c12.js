@@ -1,7 +1,7 @@
 window.__D = window.__D || [];
 window.__D.push({ no:"12", cat:"模型", icon:"⚙️", title:"模型 / 网关 / 上下文",
       desc:"免费额度聚合、本地训练、官方技能库、上下文压缩。",
-      tags:["18 个"],
+      tags:["19 个"],
       items:[
         {name:"FreeLLMAPI", license:"MIT", repo_url:"https://github.com/tashfeenahmed/freellmapi", dl:"https://github.com/tashfeenahmed/freellmapi/releases", use:"可商用·保留署名", cn:"87 家免费模型"},
         {name:"Headroom", license:"Apache-2.0", repo_url:"https://github.com/headroomlabs-ai/headroom", dl:"https://github.com/headroomlabs-ai/headroom/releases", use:"可商用·保留署名", cn:"上下文压缩省 token"},
@@ -23,5 +23,6 @@ window.__D.push({ no:"12", cat:"模型", icon:"⚙️", title:"模型 / 网关 /
         {name:"gastownhall/beads", license:"MIT", repo_url:"https://github.com/gastownhall/beads", use:"可商用·保留署名", cn:"编码 Agent 记忆升级"},
         {name:"LibreChat", license:"MIT", repo_url:"https://github.com/LibreChat-AI/LibreChat", use:"可商用·保留署名", cn:"自托管多模型对话前端"},
         {name:"LocalAI", license:"MIT", repo_url:"https://github.com/mudler/LocalAI", use:"可商用·保留署名", cn:"本地跑各类 AI 模型引擎"},
+        {name:"cpamp-hq/cpamp", license:"MIT", repo_url:"https://github.com/cpamp-hq/cpamp", use:"可商用·保留署名", cn:"AI 网关用量成本配额监控面板"},
       ],
       links:[["仓库根目录", "https://github.com/xushan628/github-free-guide/tree/main"]] });
