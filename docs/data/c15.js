@@ -1,7 +1,7 @@
 window.__D = window.__D || [];
 window.__D.push({ no:"15", cat:"技能包", icon:"⚗️", title:"技能包 / 内容蒸馏 / 设计",
       desc:"把内容蒸馏成 skill，或直接用打包好的技能合集。",
-      tags:["27 个"],
+      tags:["28 个"],
       items:[
         {name:"宝玉技能包 baoyu-skills", license:"MIT", repo_url:"https://github.com/JimLiu/baoyu-skills", dl:"https://github.com/JimLiu/baoyu-skills/releases", use:"可商用·保留署名", cn:"22 个创作技能"},
         {name:"仓颉 cangjie-skill", license:"MIT", repo_url:"https://github.com/kangarooking/cangjie-skill", dl:"https://github.com/kangarooking/cangjie-skill/releases", use:"可商用·保留署名", cn:"书转 skill"},
@@ -33,5 +33,6 @@ window.__D.push({ no:"15", cat:"技能包", icon:"⚗️", title:"技能包 / �
 
         {name:"obsidianmd/obsidian-skills", license:"MIT", repo_url:"https://github.com/obsidianmd/obsidian-skills", use:"可商用·保留署名", cn:"让 Agent 用 Obsidian 笔记"},
         {name:"khazix-skills", license:"MIT", repo_url:"https://github.com/KKKKhazix/khazix-skills", use:"可商用·保留署名", cn:"中文 AI Agent 技能合集"},
+        {name:"VoltAgent/awesome-design-md", license:"MIT", repo_url:"https://github.com/VoltAgent/awesome-design-md", use:"可商用·保留署名", cn:"品牌设计系统 DESIGN.md 清单 供 Agent 生成 UI"},
       ],
       links:[["仓库根目录", "https://github.com/xushan628/github-free-guide/tree/main"]] });
