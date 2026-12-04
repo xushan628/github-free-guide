@@ -1,7 +1,7 @@
 window.__D = window.__D || [];
 window.__D.push({ no:"17", cat:"游戏", icon:"🎮", title:"游戏 / 像素美术",
       desc:"原神、崩铁挂机，安卓跑 Steam，像素特效 —— 先说清楚：会封号。",
-      tags:["13 个"],
+      tags:["14 个"],
       items:[
         {name:"DroidDeck", license:"GPL-3.0", repo_url:"https://github.com/Droid-Deck/DroidDeck", dl:"https://github.com/Droid-Deck/DroidDeck/releases", use:"可商用·需开源", cn:"安卓跑 Steam"},
         {name:"BetterGI", license:"GPL-3.0", repo_url:"https://github.com/babalae/better-genshin-impact", dl:"https://github.com/babalae/better-genshin-impact/releases", use:"可商用·需开源", cn:"原神自动化"},
@@ -16,5 +16,6 @@ window.__D.push({ no:"17", cat:"游戏", icon:"🎮", title:"游戏 / 像素美�
         {name:"omonkeyz/xbox-emulator", license:"GPL-3.0", repo_url:"https://github.com/omonkeyz/xbox-emulator", dl:"https://github.com/omonkeyz/xbox-emulator/releases", use:"可商用·需开源", cn:"Xbox Series X|S 构建"},
         {name:"ubiquitarianism/leonida", license:"GPL-3.0", repo_url:"https://github.com/ubiquitarianism/leonida", dl:"https://github.com/ubiquitarianism/leonida/releases", use:"可商用·需开源", cn:"Xbox → PC 的 GTA VI"},
         {name:"JannisX11/blockbench", license:"GPL-3.0", repo_url:"https://github.com/JannisX11/blockbench", dl:"https://github.com/JannisX11/blockbench/releases", use:"可商用·需开源", cn:"低多边形 3D 像素建模编辑器"},
+        {name:"WhiteTowerAI/ohmygame", license:"Apache-2.0", repo_url:"https://github.com/WhiteTowerAI/ohmygame", use:"可商用·保留署名", cn:"AI 辅助的单人游戏创作工作室"},
       ],
       links:[["仓库根目录", "https://github.com/xushan628/github-free-guide/tree/main"]] });
