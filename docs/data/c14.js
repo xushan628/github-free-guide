@@ -1,7 +1,7 @@
 window.__D = window.__D || [];
 window.__D.push({ no:"14", cat:"自托管", icon:"🏠", title:"其他项目 / 自托管",
       desc:"一时归不了类的：影视站、ERP、股票、命盘、闲鱼自动化。",
-      tags:["26 个"],
+      tags:["27 个"],
       items:[
         {name:"LibreTV", license:"AGPL-3.0", repo_url:"https://github.com/LibreSpark/LibreTV", dl:"https://github.com/LibreSpark/LibreTV/releases", use:"可商用·需开源", cn:"自建影视站"},
         {name:"ERPNext", license:"GPL-3.0", repo_url:"https://github.com/frappe/erpnext", dl:"https://github.com/frappe/erpnext/releases", use:"可商用·需开源", cn:"开源 ERP"},
@@ -30,5 +30,6 @@ window.__D.push({ no:"14", cat:"自托管", icon:"🏠", title:"其他项目 / �
         {name:"Arcane", license:"BSD-3-Clause", repo_url:"https://github.com/getarcaneapp/arcane", use:"可商用·保留署名", cn:"Docker 容器管理 Web 界面"},
         {name:"listmonk", license:"AGPL-3.0", repo_url:"https://github.com/knadh/listmonk", use:"可商用·需开源", cn:"自托管邮件订阅通讯管理"},
         {name:"coollabsio/coolify", license:"Apache-2.0", repo_url:"https://github.com/coollabsio/coolify", use:"可商用·保留署名", cn:"自托管 PaaS 一键部署网站应用"},
+        {name:"ArnasDon/wacrm", license:"MIT", repo_url:"https://github.com/ArnasDon/wacrm", use:"可商用·保留署名", cn:"自托管 WhatsApp CRM 模板"},
       ],
       links:[["仓库根目录", "https://github.com/xushan628/github-free-guide/tree/main"]] });
