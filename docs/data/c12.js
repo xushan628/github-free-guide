@@ -1,7 +1,7 @@
 window.__D = window.__D || [];
 window.__D.push({ no:"12", cat:"模型", icon:"⚙️", title:"模型 / 网关 / 上下文",
       desc:"免费额度聚合、本地训练、官方技能库、上下文压缩。",
-      tags:["20 个"],
+      tags:["21 个"],
       items:[
         {name:"FreeLLMAPI", license:"MIT", repo_url:"https://github.com/tashfeenahmed/freellmapi", dl:"https://github.com/tashfeenahmed/freellmapi/releases", use:"可商用·保留署名", cn:"87 家免费模型"},
         {name:"Headroom", license:"Apache-2.0", repo_url:"https://github.com/headroomlabs-ai/headroom", dl:"https://github.com/headroomlabs-ai/headroom/releases", use:"可商用·保留署名", cn:"上下文压缩省 token"},
@@ -25,5 +25,6 @@ window.__D.push({ no:"12", cat:"模型", icon:"⚙️", title:"模型 / 网关 /
         {name:"LocalAI", license:"MIT", repo_url:"https://github.com/mudler/LocalAI", use:"可商用·保留署名", cn:"本地跑各类 AI 模型引擎"},
         {name:"cpamp-hq/cpamp", license:"MIT", repo_url:"https://github.com/cpamp-hq/cpamp", use:"可商用·保留署名", cn:"AI 网关用量成本配额监控面板"},
         {name:"jundot/omlx", license:"Apache-2.0", repo_url:"https://github.com/jundot/omlx", use:"可商用·保留署名", cn:"苹果芯片本地大模型推理服务器"},
+        {name:"yamadashy/repomix", license:"MIT", repo_url:"https://github.com/yamadashy/repomix", use:"可商用·保留署名", cn:"把代码仓库打包成AI友好单文件"},
       ],
       links:[["仓库根目录", "https://github.com/xushan628/github-free-guide/tree/main"]] });
