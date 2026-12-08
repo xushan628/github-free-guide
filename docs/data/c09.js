@@ -1,7 +1,7 @@
 window.__D = window.__D || [];
 window.__D.push({ no:"9", cat:"采集", icon:"🕷️", title:"采集 / 求职 / 信息源",
       desc:"爬数据、投简历、盯订阅源 —— 注意平台条款。",
-      tags:["9 个"],
+      tags:["10 个"],
       items:[
         {name:"MediaCrawler", license:"NOASSERTION", repo_url:"https://github.com/NanmiCoder/MediaCrawler", dl:"https://github.com/NanmiCoder/MediaCrawler/releases", use:"商用请先联系作者", cn:"多平台采集"},
         {name:"Crawl4AI", license:"Apache-2.0", repo_url:"https://github.com/unclecode/crawl4ai", dl:"https://github.com/unclecode/crawl4ai/releases", use:"可商用·保留署名", cn:"LLM 爬虫"},
@@ -12,5 +12,6 @@ window.__D.push({ no:"9", cat:"采集", icon:"🕷️", title:"采集 / 求职 /
         {name:"Folo", license:"AGPL-3.0", repo_url:"https://github.com/RSSNext/Folo", dl:"https://github.com/RSSNext/Folo/releases", use:"可商用·需开源", cn:"AI RSS 阅读器"},
         {name:"firecrawl/firecrawl", license:"AGPL-3.0", repo_url:"https://github.com/firecrawl/firecrawl", dl:"https://github.com/firecrawl/firecrawl/releases", use:"可商用·需开源", cn:"面向 Agent 的知识基础设施"},
         {name:"lukasz-madon/awesome-remote-job", license:"无 LICENSE", repo_url:"https://github.com/lukasz-madon/awesome-remote-job", use:"商用请先联系作者", cn:"远程工作岗位与资源清单"},
+        {name:"koala73/worldmonitor", license:"AGPL-3.0", repo_url:"https://github.com/koala73/worldmonitor", use:"可商用·需开源", cn:"全球实时情报看板与MCP服务"},
       ],
       links:[["仓库根目录", "https://github.com/xushan628/github-free-guide/tree/main"]] });
