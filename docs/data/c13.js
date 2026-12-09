@@ -1,7 +1,7 @@
 window.__D = window.__D || [];
 window.__D.push({ no:"13", cat:"浏览器", icon:"🌐", title:"桌面自动化 / 浏览器 Agent",
       desc:"让 agent 像人一样点网页、操作桌面。",
-      tags:["14 个"],
+      tags:["15 个"],
       items:[
         {name:"UI-TARS Desktop", license:"Apache-2.0", repo_url:"https://github.com/bytedance/UI-TARS-desktop", dl:"https://github.com/bytedance/UI-TARS-desktop/releases", use:"可商用·保留署名", cn:"一句话接管电脑"},
         {name:"moli", license:"Apache-2.0", repo_url:"https://github.com/lexmount/moli", dl:"https://github.com/lexmount/moli/releases", use:"可商用·保留署名", cn:"Agent 浏览器"},
@@ -18,5 +18,6 @@ window.__D.push({ no:"13", cat:"浏览器", icon:"🌐", title:"桌面自动化 
         {name:"nanobrowser/nanobrowser", license:"Apache-2.0", repo_url:"https://github.com/nanobrowser/nanobrowser", use:"可商用·保留署名", cn:"真实登录浏览器自动跑网页任务的 AI 代理"},
         {name:"homeassistant-ai/ha-mcp", license:"MIT", repo_url:"https://github.com/homeassistant-ai/ha-mcp", use:"可商用·保留署名", cn:"Home Assistant智能家居AI自动化MCP"},
         {name:"jackwener/OpenCLI", license:"Apache-2.0", repo_url:"https://github.com/jackwener/OpenCLI", use:"可商用·保留署名", cn:"网站转CLI并自动化已登录浏览器"},
+        {name:"CursorTouch/Windows-MCP", license:"MIT", repo_url:"https://github.com/CursorTouch/Windows-MCP", use:"可商用·保留署名", cn:"Windows电脑用桌面控制MCP"},
       ],
       links:[["仓库根目录", "https://github.com/xushan628/github-free-guide/tree/main"]] });
