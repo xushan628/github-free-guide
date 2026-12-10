@@ -1,7 +1,7 @@
 window.__D = window.__D || [];
 window.__D.push({ no:"15", cat:"技能包", icon:"⚗️", title:"技能包 / 内容蒸馏 / 设计",
       desc:"把内容蒸馏成 skill，或直接用打包好的技能合集。",
-      tags:["32 个"],
+      tags:["33 个"],
       items:[
         {name:"宝玉技能包 baoyu-skills", license:"MIT", repo_url:"https://github.com/JimLiu/baoyu-skills", dl:"https://github.com/JimLiu/baoyu-skills/releases", use:"可商用·保留署名", cn:"22 个创作技能"},
         {name:"仓颉 cangjie-skill", license:"MIT", repo_url:"https://github.com/kangarooking/cangjie-skill", dl:"https://github.com/kangarooking/cangjie-skill/releases", use:"可商用·保留署名", cn:"书转 skill"},
@@ -38,5 +38,6 @@ window.__D.push({ no:"15", cat:"技能包", icon:"⚗️", title:"技能包 / �
         {name:"satnaing/shadcn-admin", license:"MIT", repo_url:"https://github.com/satnaing/shadcn-admin", use:"可商用·保留署名", cn:"Shadcn+Vite后台管理UI模板"},
         {name:"google-labs-code/design.md", license:"Apache-2.0", repo_url:"https://github.com/google-labs-code/design.md", use:"可商用·保留署名", cn:"给编码Agent的视觉身份DESIGN.md规范"},
         {name:"sickn33/agentic-awesome-skills", license:"MIT", repo_url:"https://github.com/sickn33/agentic-awesome-skills", use:"可商用·保留署名", cn:"3000+AI Agent技能清单"},
+        {name:"majidmanzarpour/threejs-game-skills", license:"MIT", repo_url:"https://github.com/majidmanzarpour/threejs-game-skills", use:"可商用·保留署名", cn:"AI生成Three.js浏览器游戏技能包"},
       ],
       links:[["仓库根目录", "https://github.com/xushan628/github-free-guide/tree/main"]] });
