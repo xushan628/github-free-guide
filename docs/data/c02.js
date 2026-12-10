@@ -1,7 +1,7 @@
 window.__D = window.__D || [];
 window.__D.push({ no:"2", cat:"学习", icon:"📚", title:"学习 / 教材 / 知识库",
       desc:"从零学 AI、找教材、背古诗、刷考公、刷网课。",
-      tags:["17 个"],
+      tags:["21 个"],
       items:[
         {name:"microsoft/AI-For-Beginners", license:"MIT", repo_url:"https://github.com/microsoft/AI-For-Beginners", dl:"https://github.com/microsoft/AI-For-Beginners/releases", use:"可商用·保留署名", cn:"微软 AI 课程"},
         {name:"ChinaTextbook", license:"无 LICENSE", repo_url:"https://github.com/TapXWorld/ChinaTextbook", dl:"https://github.com/TapXWorld/ChinaTextbook/releases", use:"商用请先联系作者", cn:"教材 PDF 合集"},
@@ -20,5 +20,9 @@ window.__D.push({ no:"2", cat:"学习", icon:"📚", title:"学习 / 教材 / �
         {name:"ManimCommunity/manim", license:"MIT", repo_url:"https://github.com/ManimCommunity/manim", use:"可商用·保留署名", cn:"数学概念动画制作框架"},
         {name:"rohitg00/ai-engineering-from-scratch", license:"MIT", repo_url:"https://github.com/rohitg00/ai-engineering-from-scratch", use:"可商用·保留署名", cn:"AI工程从零入门系统课程"},
         {name:"mengxi-ream/read-frog", license:"GPL-3.0", repo_url:"https://github.com/mengxi-ream/read-frog", use:"可商用·需开源", cn:"AI语言学习闪词卡·陪读蛙"},
+        {name:"RealKai42/qwerty-learner", license:"GPL-3.0", repo_url:"https://github.com/RealKai42/qwerty-learner", use:"可商用·需开源", cn:"打字记单词·英语肌肉记忆练习"},
+        {name:"solidSpoon/DashPlayer", license:"AGPL-3.0", repo_url:"https://github.com/solidSpoon/DashPlayer", use:"可商用·需开源", cn:"美剧播放器·沉浸式练英语听力"},
+        {name:"CaviraOSS/PageLM", license:"NOASSERTION", repo_url:"https://github.com/CaviraOSS/PageLM", use:"商用请先联系作者", cn:"NotebookLM社区版·材料转测验闪卡播客"},
+        {name:"WenyuChiou/awesome-agentic-ai-zh", license:"MIT", repo_url:"https://github.com/WenyuChiou/awesome-agentic-ai-zh", use:"可商用·保留署名", cn:"三语AI Agent学习路线图"},
       ],
       links:[["仓库根目录", "https://github.com/xushan628/github-free-guide/tree/main"]] });
