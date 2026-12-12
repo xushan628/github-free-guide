@@ -1,7 +1,7 @@
 window.__D = window.__D || [];
 window.__D.push({ no:"14", cat:"自托管", icon:"🏠", title:"其他项目 / 自托管",
       desc:"一时归不了类的：影视站、ERP、股票、命盘、闲鱼自动化。",
-      tags:["29 个"],
+      tags:["31 个"],
       items:[
         {name:"LibreTV", license:"AGPL-3.0", repo_url:"https://github.com/LibreSpark/LibreTV", dl:"https://github.com/LibreSpark/LibreTV/releases", use:"可商用·需开源", cn:"自建影视站"},
         {name:"ERPNext", license:"GPL-3.0", repo_url:"https://github.com/frappe/erpnext", dl:"https://github.com/frappe/erpnext/releases", use:"可商用·需开源", cn:"开源 ERP"},
@@ -33,5 +33,7 @@ window.__D.push({ no:"14", cat:"自托管", icon:"🏠", title:"其他项目 / �
         {name:"ArnasDon/wacrm", license:"MIT", repo_url:"https://github.com/ArnasDon/wacrm", use:"可商用·保留署名", cn:"自托管 WhatsApp CRM 模板"},
         {name:"henrygd/beszel", license:"MIT", repo_url:"https://github.com/henrygd/beszel", use:"可商用·保留署名", cn:"轻量服务器监控Docker统计告警"},
         {name:"gotify/server", license:"NOASSERTION", repo_url:"https://github.com/gotify/server", use:"商用请先联系作者", cn:"自建WebSocket实时消息推送服务"},
+        {name:"abhinavxd/libredesk", license:"AGPL-3.0", repo_url:"https://github.com/abhinavxd/libredesk", use:"可商用·需开源", cn:"单二进制自托管客服工单台"},
+        {name:"garethgeorge/backrest", license:"GPL-3.0", repo_url:"https://github.com/garethgeorge/backrest", use:"可商用·需开源", cn:"restic备份Web界面与编排"},
       ],
       links:[["仓库根目录", "https://github.com/xushan628/github-free-guide/tree/main"]] });
