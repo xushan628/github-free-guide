@@ -1,7 +1,7 @@
 window.__D = window.__D || [];
 window.__D.push({ no:"4", cat:"文档", icon:"📄", title:"文档 / 办公 / 数据",
       desc:"PDF、表格、数据库、OCR：文件不出本机就能处理完。",
-      tags:["26 个"],
+      tags:["27 个"],
       items:[
         {name:"OfficeCLI", license:"Apache-2.0", repo_url:"https://github.com/iOfficeAI/OfficeCLI", dl:"https://github.com/iOfficeAI/OfficeCLI/releases", use:"可商用·保留署名", cn:"AI 读写 Office"},
         {name:"IT-Tools", license:"GPL-3.0", repo_url:"https://github.com/CorentinTh/it-tools", dl:"https://github.com/CorentinTh/it-tools/releases", use:"可商用·需开源", cn:"前端小工具集"},
@@ -31,5 +31,6 @@ window.__D.push({ no:"4", cat:"文档", icon:"📄", title:"文档 / 办公 / �
         {name:"PDFCraftTool/pdfcraft", license:"AGPL-3.0", repo_url:"https://github.com/PDFCraftTool/pdfcraft", use:"可商用·需开源", cn:"浏览器本地 90+ PDF 工具 不上传服务器"},
         {name:"xunbu/docutranslate", license:"MPL-2.0", repo_url:"https://github.com/xunbu/docutranslate", use:"可商用·需开源", cn:"PDF/Word/EPUB/字幕多格式翻译"},
         {name:"KnifeLemon/Filee", license:"MIT", repo_url:"https://github.com/KnifeLemon/Filee", use:"可商用·保留署名", cn:"离线拖拽转换263种文件格式"},
+        {name:"genspark-ai/genoffice", license:"Apache-2.0", repo_url:"https://github.com/genspark-ai/genoffice", use:"可商用·保留署名", cn:"本地优先AI办公套件·文档表格幻灯片"},
       ],
       links:[["仓库根目录", "https://github.com/xushan628/github-free-guide/tree/main"]] });
