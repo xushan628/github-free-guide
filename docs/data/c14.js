@@ -1,7 +1,7 @@
 window.__D = window.__D || [];
 window.__D.push({ no:"14", cat:"自托管", icon:"🏠", title:"其他项目 / 自托管",
       desc:"一时归不了类的：影视站、ERP、股票、命盘、闲鱼自动化。",
-      tags:["33 个"],
+      tags:["35 个"],
       items:[
         {name:"LibreTV", license:"AGPL-3.0", repo_url:"https://github.com/LibreSpark/LibreTV", dl:"https://github.com/LibreSpark/LibreTV/releases", use:"可商用·需开源", cn:"自建影视站"},
         {name:"ERPNext", license:"GPL-3.0", repo_url:"https://github.com/frappe/erpnext", dl:"https://github.com/frappe/erpnext/releases", use:"可商用·需开源", cn:"开源 ERP"},
@@ -37,5 +37,7 @@ window.__D.push({ no:"14", cat:"自托管", icon:"🏠", title:"其他项目 / �
         {name:"garethgeorge/backrest", license:"GPL-3.0", repo_url:"https://github.com/garethgeorge/backrest", use:"可商用·需开源", cn:"restic备份Web界面与编排"},
         {name:"Crosstalk-Solutions/project-nomad", license:"Apache-2.0", repo_url:"https://github.com/Crosstalk-Solutions/project-nomad", use:"可商用·保留署名", cn:"离线知识教育服务器·维基书籍课程地图"},
         {name:"bookorbit/bookorbit", license:"AGPL-3.0", repo_url:"https://github.com/bookorbit/bookorbit", use:"可商用·需开源", cn:"自托管电子书有声书数字图书馆"},
+        {name:"koush/scrypted", license:"NOASSERTION", repo_url:"https://github.com/koush/scrypted", use:"商用请先联系作者", cn:"智能家居摄像头视频集成自动化"},
+        {name:"chthollyphile/folia-major", license:"AGPL-3.0", repo_url:"https://github.com/chthollyphile/folia-major", use:"可商用·需开源", cn:"本地音乐播放器·歌词动画"},
       ],
       links:[["仓库根目录", "https://github.com/xushan628/github-free-guide/tree/main"]] });
