@@ -1,7 +1,7 @@
 window.__D = window.__D || [];
 window.__D.push({ no:"5", cat:"图像", icon:"🖼️", title:"图像 / 设计 / 视觉",
       desc:"修图、放大、抠图、做架构图，还有自托管相册。",
-      tags:["19 个"],
+      tags:["18 个"],
       items:[
         {name:"Immich", license:"AGPL-3.0", repo_url:"https://github.com/immich-app/immich", dl:"https://github.com/immich-app/immich/releases", use:"可商用·需开源", cn:"自托管相册"},
         {name:"Upscayl", license:"AGPL-3.0", repo_url:"https://github.com/upscayl/upscayl", dl:"https://github.com/upscayl/upscayl/releases", use:"可商用·需开源", cn:"图片放大"},
@@ -17,7 +17,6 @@ window.__D.push({ no:"5", cat:"图像", icon:"🖼️", title:"图像 / 设计 /
         {name:"caru-ini/stack-diagram", license:"MIT", repo_url:"https://github.com/caru-ini/stack-diagram", dl:"https://github.com/caru-ini/stack-diagram/releases", use:"可商用·保留署名", cn:"Agent skill"},
         {name:"nexu-io/open-design", license:"Apache-2.0", repo_url:"https://github.com/nexu-io/open-design", dl:"https://github.com/nexu-io/open-design/releases", use:"可商用·保留署名", cn:"协作式 AI 设计 Agent 工作"},
         {name:"toyxyz/toyxyz_RGBMocap", license:"NOASSERTION", repo_url:"https://github.com/toyxyz/toyxyz_RGBMocap", dl:"https://github.com/toyxyz/toyxyz_RGBMocap/releases", use:"商用请先联系作者", cn:"Windows 本地视频动作捕捉"},
-        {name:"paipiange/nvzhuang", license:"MIT", repo_url:"https://github.com/paipiange/nvzhuang", dl:"https://github.com/paipiange/nvzhuang/releases", use:"可商用·保留署名", cn:"AI 女装参考图集与虚拟试穿网站"},
         {name:"open-pencil/open-pencil", license:"MIT", repo_url:"https://github.com/open-pencil/open-pencil", dl:"https://github.com/open-pencil/open-pencil/releases", use:"可商用·保留署名", cn:"开源 Figma 替代设计编辑器"},
         {name:"Yqnn/svg-path-editor", license:"AGPL-3.0", repo_url:"https://github.com/Yqnn/svg-path-editor", use:"可商用·需开源", cn:"在线 SVG 路径矢量编辑器"},
         {name:"dashboard-icons", license:"Apache-2.0", repo_url:"https://github.com/homarr-labs/dashboard-icons", use:"可商用·保留署名", cn:"仪表盘图标与 Logo 素材包"},
