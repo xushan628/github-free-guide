@@ -1,7 +1,7 @@
 window.__D = window.__D || [];
 window.__D.push({ no:"3", cat:"下载", icon:"⬇️", title:"下载 / 传文件 / 远控",
       desc:"扒素材、传手机、远程控制，全部不经过第三方服务器。",
-      tags:["17 个"],
+      tags:["18 个"],
       items:[
         {name:"yt-dlp", license:"Unlicense", repo_url:"https://github.com/yt-dlp/yt-dlp", dl:"https://github.com/yt-dlp/yt-dlp/releases", use:"可商用·保留署名", cn:"视频下载器"},
         {name:"Gopeed", license:"GPL-3.0", repo_url:"https://github.com/GopeedLab/gopeed", dl:"https://github.com/GopeedLab/gopeed/releases", use:"可商用·需开源", cn:"下载器"},
@@ -21,5 +21,6 @@ window.__D.push({ no:"3", cat:"下载", icon:"⬇️", title:"下载 / 传文件
         {name:"syncthing", license:"MPL-2.0", repo_url:"https://github.com/syncthing/syncthing", use:"可商用·需开源", cn:"P2P多设备文件夹持续同步"},
         {name:"OpenListTeam/OpenList", license:"AGPL-3.0", repo_url:"https://github.com/OpenListTeam/OpenList", dl:"https://github.com/OpenListTeam/OpenList/releases", use:"可商用·需开源", cn:"AList分叉·多网盘聚合列表"},
         {name:"qbittorrent/qBittorrent", license:"NOASSERTION", repo_url:"https://github.com/qbittorrent/qBittorrent", use:"商用请先联系作者", cn:"经典BT种子下载客户端"},
+        {name:"rclone/rclone", license:"MIT", repo_url:"https://github.com/rclone/rclone", use:"可商用·保留署名", cn:"多云存储同步备份·加密挂载"},
       ],
       links:[["仓库根目录", "https://github.com/xushan628/github-free-guide/tree/main"]] });
