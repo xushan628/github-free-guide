@@ -1,7 +1,7 @@
 window.__D = window.__D || [];
 window.__D.push({ no:"7", cat:"桌面", icon:"🖥️", title:"桌面 / 输入 / 系统",
       desc:"输入法、剪贴板、系统精简、系统级小工具。",
-      tags:["17 个"],
+      tags:["18 个"],
       items:[
         {name:"WinUtil", license:"MIT", repo_url:"https://github.com/ChrisTitusTech/winutil", dl:"https://github.com/ChrisTitusTech/winutil/releases", use:"可商用·保留署名", cn:"Windows 一键精简"},
         {name:"Hyprland", license:"BSD-3-Clause", repo_url:"https://github.com/hyprwm/Hyprland", dl:"https://github.com/hyprwm/Hyprland/releases", use:"可商用·保留署名", cn:"平铺式桌面"},
@@ -20,5 +20,6 @@ window.__D.push({ no:"7", cat:"桌面", icon:"🖥️", title:"桌面 / 输入 /
         {name:"LingCore/WinShun", license:"MIT", repo_url:"https://github.com/LingCore/WinShun", dl:"https://github.com/LingCore/WinShun/releases", use:"可商用·保留署名", cn:"Windows 拼音全文搜索启动器"},
         {name:"monkeytypegame/monkeytype", license:"GPL-3.0", repo_url:"https://github.com/monkeytypegame/monkeytype", use:"可商用·需开源", cn:"可定制打字测速练习网站"},
         {name:"flectar/mail", license:"AGPL-3.0", repo_url:"https://github.com/flectar/mail", dl:"https://github.com/flectar/mail/releases", use:"可商用·需开源", cn:"跨平台轻量邮件日历客户端"},
+        {name:"files-community/Files", license:"MIT", repo_url:"https://github.com/files-community/Files", dl:"https://github.com/files-community/Files/releases", use:"可商用·保留署名", cn:"Windows 现代文件管理器"},
       ],
       links:[["仓库根目录", "https://github.com/xushan628/github-free-guide/tree/main"]] });
