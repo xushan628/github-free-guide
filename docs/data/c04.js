@@ -1,7 +1,7 @@
 window.__D = window.__D || [];
 window.__D.push({ no:"4", cat:"文档", icon:"📄", title:"文档 / 办公 / 数据",
       desc:"PDF、表格、数据库、OCR：文件不出本机就能处理完。",
-      tags:["29 个"],
+      tags:["30 个"],
       items:[
         {name:"OfficeCLI", license:"Apache-2.0", repo_url:"https://github.com/iOfficeAI/OfficeCLI", dl:"https://github.com/iOfficeAI/OfficeCLI/releases", use:"可商用·保留署名", cn:"AI 读写 Office"},
         {name:"IT-Tools", license:"GPL-3.0", repo_url:"https://github.com/CorentinTh/it-tools", dl:"https://github.com/CorentinTh/it-tools/releases", use:"可商用·需开源", cn:"前端小工具集"},
@@ -34,5 +34,6 @@ window.__D.push({ no:"4", cat:"文档", icon:"📄", title:"文档 / 办公 / �
         {name:"genspark-ai/genoffice", license:"Apache-2.0", repo_url:"https://github.com/genspark-ai/genoffice", use:"可商用·保留署名", cn:"本地优先AI办公套件·文档表格幻灯片"},
         {name:"elie222/inbox-zero", license:"NOASSERTION", repo_url:"https://github.com/elie222/inbox-zero", use:"商用请先联系作者", cn:"AI邮件助手·快速清空收件箱"},
         {name:"ZihangDong/toolknit-desktop", license:"MIT", repo_url:"https://github.com/ZihangDong/toolknit-desktop", use:"可商用·保留署名", cn:"桌面中文工具箱·音视频图片PDF"},
+        {name:"fastrepl/anarlog", license:"MIT", repo_url:"https://github.com/fastrepl/anarlog", dl:"https://github.com/fastrepl/anarlog/releases", use:"可商用·保留署名", cn:"本地优先 AI 会议笔记本·BYOK"},
       ],
       links:[["仓库根目录", "https://github.com/xushan628/github-free-guide/tree/main"]] });
