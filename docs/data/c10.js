@@ -1,7 +1,7 @@
 window.__D = window.__D || [];
 window.__D.push({ no:"10", cat:"Agent", icon:"🤖", title:"Agent 框架 / 插件",
       desc:"让 agent 真正干活的底座：工作台、多 agent 编排、记忆。",
-      tags:["31 个"],
+      tags:["32 个"],
       items:[
         {name:"DeepSeek Harness", license:"MIT", repo_url:"https://github.com/deepseek-ai/deepseek-harness", dl:"https://github.com/deepseek-ai/deepseek-harness/releases", use:"可商用·保留署名", cn:"Agent 框架"},
         {name:"DS Bot", license:"Apache-2.0", repo_url:"https://github.com/Fei2411/DS-Bot", dl:"https://github.com/Fei2411/DS-Bot/releases", use:"可商用·保留署名", cn:"多 bot 团队"},
@@ -36,5 +36,6 @@ window.__D.push({ no:"10", cat:"Agent", icon:"🤖", title:"Agent 框架 / 插�
         {name:"langbot-app/LangBot", license:"Apache-2.0", repo_url:"https://github.com/langbot-app/LangBot", use:"可商用·保留署名", cn:"生产级多平台IM机器人开发平台"},
         {name:"thesysdev/openui", license:"MIT", repo_url:"https://github.com/thesysdev/openui", use:"可商用·保留署名", cn:"生成式UI开放标准与框架"},
         {name:"googleapis/mcp-toolbox", license:"Apache-2.0", repo_url:"https://github.com/googleapis/mcp-toolbox", use:"可商用·保留署名", cn:"数据库MCP服务端·接AI查库"},
+        {name:"ahujasid/mcp-for-blender", license:"GPL-3.0", repo_url:"https://github.com/ahujasid/mcp-for-blender", use:"可商用·需开源", cn:"LLM 控 Blender 3D·MCP 插件"},
       ],
       links:[["仓库根目录", "https://github.com/xushan628/github-free-guide/tree/main"]] });
