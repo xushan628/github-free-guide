@@ -1,7 +1,7 @@
 window.__D = window.__D || [];
 window.__D.push({ no:"6", cat:"视听", icon:"🎬", title:"视频剪辑 / 录屏 / 合成",
       desc:"录屏、无损剪、自动合成短视频、球路追踪。",
-      tags:["26 个"],
+      tags:["27 个"],
       items:[
         {name:"OBS Studio", license:"GPL-2.0", repo_url:"https://github.com/obsproject/obs-studio", dl:"https://github.com/obsproject/obs-studio/releases", use:"可商用·需开源", cn:"录屏直播"},
         {name:"LosslessCut", license:"GPL-2.0", repo_url:"https://github.com/mifi/lossless-cut", dl:"https://github.com/mifi/lossless-cut/releases", use:"可商用·需开源", cn:"无损剪切"},
@@ -32,5 +32,6 @@ window.__D.push({ no:"6", cat:"视听", icon:"🎬", title:"视频剪辑 / 录�
         {name:"Hao0321/Editkin", license:"GPL-3.0", repo_url:"https://github.com/Hao0321/Editkin", use:"可商用·需开源", cn:"本地优先可时间线编辑AI视频编辑器"},
         {name:"charmbracelet/vhs", license:"MIT", repo_url:"https://github.com/charmbracelet/vhs", use:"可商用·保留署名", cn:"终端命令录屏转GIF/视频"},
         {name:"dmtrKovalenko/fframes", license:"MIT", repo_url:"https://github.com/dmtrKovalenko/fframes", use:"可商用·保留署名", cn:"代码化快速渲染视频动效框架"},
+        {name:"lcy362/agnes-video-generator", license:"MIT", repo_url:"https://github.com/lcy362/agnes-video-generator", dl:"https://github.com/lcy362/agnes-video-generator/releases", use:"可商用·保留署名", cn:"免费开源 AI 视频生成·多镜头故事"},
       ],
       links:[["仓库根目录", "https://github.com/xushan628/github-free-guide/tree/main"]] });
