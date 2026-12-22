@@ -1,7 +1,7 @@
 window.__D = window.__D || [];
 window.__D.push({ no:"8", cat:"手机", icon:"📱", title:"手机 / 安卓 / 电视端",
       desc:"手机上跑 agent、去广告、电视瘦身、安卓跑 Windows 应用。",
-      tags:["22 个"],
+      tags:["23 个"],
       items:[
         {name:"Mika", license:"Apache-2.0", repo_url:"https://github.com/wangzan101/Mika", dl:"https://github.com/wangzan101/Mika/releases", use:"可商用·保留署名", cn:"手机 AI 助手"},
         {name:"Cactus", license:"Apache-2.0", repo_url:"https://github.com/cactus-compute/cactus", dl:"https://github.com/cactus-compute/cactus/releases", use:"可商用·保留署名", cn:"端侧小模型"},
@@ -26,5 +26,6 @@ window.__D.push({ no:"8", cat:"手机", icon:"📱", title:"手机 / 安卓 / �
         {name:"niedev/RTranslator", license:"Apache-2.0", repo_url:"https://github.com/niedev/RTranslator", use:"可商用·保留署名", cn:"安卓本地实时翻译应用"},
         {name:"ankidroid/Anki-Android", license:"GPL-3.0", repo_url:"https://github.com/ankidroid/Anki-Android", use:"可商用·需开源", cn:"Anki闪卡安卓端间隔重复记忆"},
         {name:"Genymobile/scrcpy", license:"Apache-2.0", repo_url:"https://github.com/Genymobile/scrcpy", use:"可商用·保留署名", cn:"安卓投屏到电脑并远程控制"},
+        {name:"readest/readest", license:"AGPL-3.0", repo_url:"https://github.com/readest/readest", use:"可商用·需开源", cn:"跨平台电子书阅读器·EPUB/PDF/MOBI"},
       ],
       links:[["仓库根目录", "https://github.com/xushan628/github-free-guide/tree/main"]] });
