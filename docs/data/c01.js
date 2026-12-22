@@ -1,7 +1,7 @@
 window.__D = window.__D || [];
 window.__D.push({ no:"1", cat:"发现", icon:"🔍", title:"找项目 / 资源导航",
       desc:"不知道装什么的时候，先从这几张单子里挑。",
-      tags:["15 个"],
+      tags:["16 个"],
       items:[
         {name:"GitHub 中文排行榜", license:"GPL-3.0", repo_url:"https://github.com/ChHsiching/GitHub-Chinese-Top-Charts", dl:"https://github.com/ChHsiching/GitHub-Chinese-Top-Charts/releases", use:"可商用·需开源", cn:"榜单"},
         {name:"HelloGitHub", license:"无 LICENSE", repo_url:"https://github.com/521xueweihan/HelloGitHub", dl:"https://github.com/521xueweihan/HelloGitHub/releases", use:"商用请先联系作者", cn:"开源月刊"},
@@ -19,5 +19,6 @@ window.__D.push({ no:"1", cat:"发现", icon:"🔍", title:"找项目 / 资源�
         {name:"Shubhamsaboo/awesome-llm-apps", license:"Apache-2.0", repo_url:"https://github.com/Shubhamsaboo/awesome-llm-apps", use:"可商用·保留署名", cn:"100+ AI 应用与 RAG 清单"},
         {name:"awesome-selfhosted/awesome-selfhosted", license:"NOASSERTION", repo_url:"https://github.com/awesome-selfhosted/awesome-selfhosted", use:"商用请先联系作者", cn:"自托管免费软件与应用导航清单"},
         {name:"timschneeb/awesome-shizuku", license:"NOASSERTION", repo_url:"https://github.com/timschneeb/awesome-shizuku", use:"商用请先联系作者", cn:"免 root Shizuku 安卓应用清单"},
+        {name:"avelino/awesome-go", license:"MIT", repo_url:"https://github.com/avelino/awesome-go", use:"可商用·保留署名", cn:"Go 语言框架库与软件精选导航清单"},
       ],
       links:[["仓库根目录", "https://github.com/xushan628/github-free-guide/tree/main"]] });
