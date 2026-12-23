@@ -40,7 +40,7 @@ window.__D.push({ no:"14", cat:"自托管", icon:"🏠", title:"其他项目 / �
         {name:"koush/scrypted", license:"NOASSERTION", repo_url:"https://github.com/koush/scrypted", use:"商用请先联系作者", cn:"智能家居摄像头视频集成自动化"},
         {name:"chthollyphile/folia-major", license:"AGPL-3.0", repo_url:"https://github.com/chthollyphile/folia-major", use:"可商用·需开源", cn:"本地音乐播放器·歌词动画"},
         {name:"razeencheng/iosbackup", license:"AGPL-3.0", repo_url:"https://github.com/razeencheng/iosbackup", dl:"https://github.com/razeencheng/iosbackup/releases", use:"可商用·需开源", cn:"iPhone/iPad 备份到 NAS 本地"},
-        {name:"AlexxIT/go2rtc", license:"MIT", repo_url:"https://github.com/AlexxIT/go2rtc", use:"可商用·保留署名", cn:"摄像头低延迟流媒体网关·RT/WebRTC"},
+        {name:"AlexxIT/go2rtc", license:"MIT", repo_url:"https://github.com/AlexxIT/go2rtc", use:"可商用·保留署名", cn:"摄像头低延迟流媒体网关·RTSP/WebRTC"},
         {name:"Pouzor/homelable", license:"MIT", repo_url:"https://github.com/Pouzor/homelable", dl:"https://github.com/Pouzor/homelable/releases", use:"可商用·保留署名", cn:"家庭实验室网络拓扑可视化与监控"},
         {name:"juanfont/headscale", license:"BSD-3-Clause", repo_url:"https://github.com/juanfont/headscale", use:"可商用·保留署名", cn:"自托管 Tailscale 控制服务器·家庭组网"},
         {name:"Gitea", license:"MIT", repo_url:"https://github.com/go-gitea/gitea", use:"可商用·保留署名", cn:"自托管 Git 服务·代码评审与协作"},
