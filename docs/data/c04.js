@@ -1,7 +1,7 @@
 window.__D = window.__D || [];
 window.__D.push({ no:"4", cat:"文档", icon:"📄", title:"文档 / 办公 / 数据",
       desc:"PDF、表格、数据库、OCR：文件不出本机就能处理完。",
-      tags:["33 个"],
+      tags:["35 个"],
       items:[
         {name:"OfficeCLI", license:"Apache-2.0", repo_url:"https://github.com/iOfficeAI/OfficeCLI", dl:"https://github.com/iOfficeAI/OfficeCLI/releases", use:"可商用·保留署名", cn:"AI 读写 Office"},
         {name:"IT-Tools", license:"GPL-3.0", repo_url:"https://github.com/CorentinTh/it-tools", dl:"https://github.com/CorentinTh/it-tools/releases", use:"可商用·需开源", cn:"前端小工具集"},
@@ -38,5 +38,7 @@ window.__D.push({ no:"4", cat:"文档", icon:"📄", title:"文档 / 办公 / �
         {name:"go-vikunja/vikunja", license:"AGPL-3.0", repo_url:"https://github.com/go-vikunja/vikunja", use:"可商用·需开源", cn:"自托管 Todo 与项目管理看板"},
         {name:"tobi/qmd", license:"MIT", repo_url:"https://github.com/tobi/qmd", use:"可商用·保留署名", cn:"本地文档/知识库 CLI 搜索·RAG"},
         {name:"westpoint-io/mimik", license:"MIT", repo_url:"https://github.com/westpoint-io/mimik", use:"可商用·保留署名", cn:"点击转分步图文指南·标注截图"},
+        {name:"NocoDB", license:"NOASSERTION", repo_url:"https://github.com/nocodb/nocodb", use:"商用请先联系作者", cn:"自托管 Airtable 替代·表格数据库"},
+        {name:"Outline", license:"NOASSERTION", repo_url:"https://github.com/outline/outline", use:"商用请先联系作者", cn:"团队知识库/Wiki·实时协作文档"},
       ],
       links:[["仓库根目录", "https://github.com/xushan628/github-free-guide/tree/main"]] });
