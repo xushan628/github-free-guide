@@ -1,7 +1,7 @@
 window.__D = window.__D || [];
 window.__D.push({ no:"13", cat:"浏览器", icon:"🌐", title:"桌面自动化 / 浏览器 Agent",
       desc:"让 agent 像人一样点网页、操作桌面。",
-      tags:["17 个"],
+      tags:["18 个"],
       items:[
         {name:"UI-TARS Desktop", license:"Apache-2.0", repo_url:"https://github.com/bytedance/UI-TARS-desktop", dl:"https://github.com/bytedance/UI-TARS-desktop/releases", use:"可商用·保留署名", cn:"一句话接管电脑"},
         {name:"moli", license:"Apache-2.0", repo_url:"https://github.com/lexmount/moli", dl:"https://github.com/lexmount/moli/releases", use:"可商用·保留署名", cn:"Agent 浏览器"},
@@ -21,5 +21,6 @@ window.__D.push({ no:"13", cat:"浏览器", icon:"🌐", title:"桌面自动化 
         {name:"CursorTouch/Windows-MCP", license:"MIT", repo_url:"https://github.com/CursorTouch/Windows-MCP", use:"可商用·保留署名", cn:"Windows电脑用桌面控制MCP"},
         {name:"Marker-Inc-Korea/AutoRAG", license:"Apache-2.0", repo_url:"https://github.com/Marker-Inc-Korea/AutoRAG", use:"可商用·保留署名", cn:"本地文件整理·个人知识库Agent"},
         {name:"dagucloud/dagu", license:"GPL-3.0", repo_url:"https://github.com/dagucloud/dagu", use:"可商用·需开源", cn:"轻量工作流编排·脚本命令容器任务调度"},
+        {name:"n8n", license:"NOASSERTION", repo_url:"https://github.com/n8n-io/n8n", use:"商用请先联系作者", cn:"可视化工作流自动化·400+ 集成"},
       ],
       links:[["仓库根目录", "https://github.com/xushan628/github-free-guide/tree/main"]] });
