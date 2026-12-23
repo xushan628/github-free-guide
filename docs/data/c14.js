@@ -1,7 +1,7 @@
 window.__D = window.__D || [];
 window.__D.push({ no:"14", cat:"自托管", icon:"🏠", title:"其他项目 / 自托管",
       desc:"一时归不了类的：影视站、ERP、股票、命盘、闲鱼自动化。",
-      tags:["39 个"],
+      tags:["41 个"],
       items:[
         {name:"LibreTV", license:"AGPL-3.0", repo_url:"https://github.com/LibreSpark/LibreTV", dl:"https://github.com/LibreSpark/LibreTV/releases", use:"可商用·需开源", cn:"自建影视站"},
         {name:"ERPNext", license:"GPL-3.0", repo_url:"https://github.com/frappe/erpnext", dl:"https://github.com/frappe/erpnext/releases", use:"可商用·需开源", cn:"开源 ERP"},
@@ -40,8 +40,10 @@ window.__D.push({ no:"14", cat:"自托管", icon:"🏠", title:"其他项目 / �
         {name:"koush/scrypted", license:"NOASSERTION", repo_url:"https://github.com/koush/scrypted", use:"商用请先联系作者", cn:"智能家居摄像头视频集成自动化"},
         {name:"chthollyphile/folia-major", license:"AGPL-3.0", repo_url:"https://github.com/chthollyphile/folia-major", use:"可商用·需开源", cn:"本地音乐播放器·歌词动画"},
         {name:"razeencheng/iosbackup", license:"AGPL-3.0", repo_url:"https://github.com/razeencheng/iosbackup", dl:"https://github.com/razeencheng/iosbackup/releases", use:"可商用·需开源", cn:"iPhone/iPad 备份到 NAS 本地"},
-        {name:"AlexxIT/go2rtc", license:"MIT", repo_url:"https://github.com/AlexxIT/go2rtc", use:"可商用·保留署名", cn:"摄像头低延迟流媒体网关·RTSP/WebRTC"},
+        {name:"AlexxIT/go2rtc", license:"MIT", repo_url:"https://github.com/AlexxIT/go2rtc", use:"可商用·保留署名", cn:"摄像头低延迟流媒体网关·RT/WebRTC"},
         {name:"Pouzor/homelable", license:"MIT", repo_url:"https://github.com/Pouzor/homelable", dl:"https://github.com/Pouzor/homelable/releases", use:"可商用·保留署名", cn:"家庭实验室网络拓扑可视化与监控"},
         {name:"juanfont/headscale", license:"BSD-3-Clause", repo_url:"https://github.com/juanfont/headscale", use:"可商用·保留署名", cn:"自托管 Tailscale 控制服务器·家庭组网"},
+        {name:"Gitea", license:"MIT", repo_url:"https://github.com/go-gitea/gitea", use:"可商用·保留署名", cn:"自托管 Git 服务·代码评审与协作"},
+        {name:"Jitsi Meet", license:"Apache-2.0", repo_url:"https://github.com/jitsi/jitsi-meet", use:"可商用·保留署名", cn:"开源音视频会议·可独立部署嵌入"},
       ],
       links:[["仓库根目录", "https://github.com/xushan628/github-free-guide/tree/main"]] });
