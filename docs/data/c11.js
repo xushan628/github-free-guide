@@ -1,7 +1,7 @@
 window.__D = window.__D || [];
 window.__D.push({ no:"11", cat:"内容", icon:"✍️", title:"AI 内容 / 自媒体 / 写作",
       desc:"写小说、做小红书、生成封面卡片、去 AI 味。",
-      tags:["17 个"],
+      tags:["18 个"],
       items:[
         {name:"oh-story-claudecode", license:"MIT", repo_url:"https://github.com/zenstory-ai/oh-story-claudecode", dl:"https://github.com/zenstory-ai/oh-story-claudecode/releases", use:"可商用·保留署名", cn:"网文写作技能包"},
         {name:"webnovel-writer", license:"GPL-3.0", repo_url:"https://github.com/lingfengQAQ/webnovel-writer", dl:"https://github.com/lingfengQAQ/webnovel-writer/releases", use:"可商用·需开源", cn:"长篇网文写作"},
@@ -21,5 +21,6 @@ window.__D.push({ no:"11", cat:"内容", icon:"✍️", title:"AI 内容 / 自�
         {name:"every-app/open-seo", license:"MIT", repo_url:"https://github.com/every-app/open-seo", use:"可商用·保留署名", cn:"开源SEO关键词外链审计分析工具"},
         {name:"EthanYoQ/Pagekin", license:"GPL-3.0", repo_url:"https://github.com/EthanYoQ/Pagekin", use:"可商用·需开源", cn:"AI长篇小说网文写作·章节蓝图伏笔追踪"},
         {name:"Bennettxai/FounderOS", license:"Apache-2.0", repo_url:"https://github.com/Bennettxai/FounderOS", dl:"https://github.com/Bennettxai/FounderOS/releases", use:"可商用·保留署名", cn:"单人公司 AI 运营指挥中心"},
+        {name:"Horizon", license:"MIT", repo_url:"https://github.com/Thysrael/Horizon", use:"可商用·保留署名", cn:"AI 新闻雷达·每日中英简报聚合"}
       ],
       links:[["仓库根目录", "https://github.com/xushan628/github-free-guide/tree/main"]] });
