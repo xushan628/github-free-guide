@@ -5,95 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GitHub 免费福利指南 · 按功能分类</title>
 <meta name="description" content="GitHub 免费商用素材、在线工具、本地 AI、Actions 定时任务、Pages 建站、Codespaces、学生包与避坑指南。">
-<style>
-  :root{
-    --bg:#0d1117; --bg2:#161b22; --card:#1c2128; --line:#30363d;
-    --fg:#e6edf3; --fg2:#9198a1; --accent:#58a6ff; --accent2:#3fb950;
-    --warn:#d29922; --radius:14px;
-  }
-  @media (prefers-color-scheme: light){
-    :root{ --bg:#f6f8fa; --bg2:#fff; --card:#fff; --line:#d0d7de;
-           --fg:#1f2328; --fg2:#59636e; --accent:#0969da; --accent2:#1a7f37; --warn:#9a6700; }
-  }
-  *{box-sizing:border-box}
-  body{
-    margin:0; background:var(--bg); color:var(--fg);
-    font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
-    -webkit-font-smoothing:antialiased;
-  }
-  a{color:var(--accent); text-decoration:none}
-  a:hover{text-decoration:underline}
-  .wrap{max-width:1080px; margin:0 auto; padding:0 20px}
-
-  header{padding:56px 0 32px; text-align:center; border-bottom:1px solid var(--line)}
-  h1{font-size:clamp(26px,4vw,40px); line-height:1.25; margin:0 0 14px; letter-spacing:-.5px}
-  h1 .grad{background:linear-gradient(90deg,#58a6ff,#3fb950,#d29922); -webkit-background-clip:text; background-clip:text; color:transparent}
-  .sub{color:var(--fg2); max-width:640px; margin:0 auto 22px; font-size:15px}
-  .stats{display:flex; gap:10px; justify-content:center; flex-wrap:wrap}
-  .stat{background:var(--bg2); border:1px solid var(--line); border-radius:999px; padding:6px 14px; font-size:13px; color:var(--fg2)}
-  .stat b{color:var(--fg)}
-
-  .toolbar{display:flex; gap:12px; align-items:center; flex-wrap:wrap; margin:28px 0 22px}
-  #q{
-    flex:1; min-width:220px; padding:11px 14px; border-radius:10px; font-size:15px;
-    background:var(--bg2); border:1px solid var(--line); color:var(--fg); outline:none;
-  }
-  #q:focus{border-color:var(--accent); box-shadow:0 0 0 3px rgba(88,166,255,.15)}
-  .pills{display:flex; gap:8px; flex-wrap:wrap}
-  .pill{
-    padding:7px 13px; border-radius:999px; font-size:13px; cursor:pointer; user-select:none;
-    background:var(--bg2); border:1px solid var(--line); color:var(--fg2); transition:.15s;
-  }
-  .pill:hover{border-color:var(--accent); color:var(--fg)}
-  .pill.on{background:var(--accent); border-color:var(--accent); color:#fff}
-
-  .grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:16px; padding-bottom:32px}
-  .card{
-    background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
-    padding:20px; transition:.18s; position:relative; overflow:hidden;
-  }
-  .card:hover{transform:translateY(-2px); border-color:var(--accent); box-shadow:0 8px 24px rgba(0,0,0,.18)}
-  .card .no{position:absolute; right:14px; top:10px; font-size:34px; font-weight:800; color:var(--line); line-height:1}
-  .card h3{margin:0 0 8px; font-size:17px; display:flex; align-items:center; gap:8px}
-  .card p{margin:0 0 12px; font-size:14px; color:var(--fg2); min-height:44px}
-  .tags{display:flex; gap:6px; flex-wrap:wrap; margin-bottom:12px}
-  .tag{font-size:11px; padding:2px 8px; border-radius:6px; background:var(--bg2); border:1px solid var(--line); color:var(--fg2)}
-  .tag.free{color:var(--accent2); border-color:rgba(63,185,80,.4)}
-  .card .links{display:flex; gap:14px; font-size:13px; flex-wrap:wrap}
-  .card ul.ds{list-style:none; margin:0 0 12px; padding:0; border-top:1px solid var(--line)}
-  .card ul.ds li{display:flex; justify-content:space-between; align-items:baseline; gap:10px;
-                 padding:6px 0; border-bottom:1px solid var(--line); font-size:13px}
-  .card ul.ds a{color:var(--fg); text-decoration:none}
-  .card ul.ds a:hover{color:var(--accent)}
-  .card ul.ds .lic{color:var(--fg2); font-size:11px; white-space:nowrap}
-  .card ul.ds .cn{color:var(--fg2); font-size:11px; margin-left:6px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
-  .card ul.ds .rt{display:flex; align-items:baseline; gap:8px; white-space:nowrap; flex-wrap:nowrap}
-  .card ul.ds .use{font-size:10px; padding:1px 5px; border-radius:6px; border:1px solid var(--line); color:var(--fg2); white-space:nowrap}
-  .card ul.ds a.dl{color:var(--accent); font-size:12px; text-decoration:none; opacity:.85; margin-left:2px}
-  .card ul.ds a.dl:hover{color:var(--accent); opacity:1}
-  footer .fine{color:var(--fg2); font-size:11.5px; margin:6px 0 0}
-
-  section.table-wrap{padding:8px 0 40px}
-  h2{font-size:22px; margin:36px 0 14px}
-  table{width:100%; border-collapse:collapse; font-size:14px; background:var(--card); border-radius:10px; overflow:hidden}
-  th,td{padding:10px 12px; text-align:left; border-bottom:1px solid var(--line)}
-  th{background:var(--bg2); font-weight:600; color:var(--fg2); font-size:13px}
-  tr:last-child td{border-bottom:none}
-
-  .note{
-    background:var(--bg2); border-left:3px solid var(--warn); border-radius:0 10px 10px 0;
-    padding:14px 18px; font-size:14px; color:var(--fg2); margin:20px 0;
-  }
-  .note b{color:var(--fg)}
-
-  footer{border-top:1px solid var(--line); padding:28px 0 48px; color:var(--fg2); font-size:13px; text-align:center}
-  footer a{color:var(--fg2); text-decoration:underline}
-  .empty{grid-column:1/-1; text-align:center; color:var(--fg2); padding:40px 0}
-  @media (max-width:640px){
-    header{padding:36px 0 24px}
-    .card p{min-height:auto}
-  }
-</style>
+<link rel="stylesheet" href="./assets/style.css">
 </head>
 <body>
 <header>
@@ -104,10 +16,10 @@
       找资源 · 用工具 · 用 AI · 自动化与上线 · 省钱避坑 · 其他（暂时归不了类的）—— 每条资源实测可达，每个素材附许可证。
     </p>
     <div class="stats">
-      <span class="stat"><b>21</b> 组分类</span>
+      <span class="stat"><b id="stat-groups">–</b> 组分类</span>
       <span class="stat"><b>200</b> 个图标已入库</span>
       <span class="stat"><b id="stat-datasets">5</b> 个开源数据集</span>
-      <span class="stat"><b>330</b> 个精选项目</span>
+      <span class="stat"><b id="stat-projects">–</b> 个精选项目</span>
     </div>
   </div>
 </header>
@@ -130,7 +42,7 @@
         <tr><td>Actions（公开仓库）</td><td>不限时长</td><td>单 job ≤ 6 小时</td></tr>
         <tr><td>Actions（私有仓库）</td><td>2,000 分钟/月</td><td>macOS 按 10× 计费</td></tr>
         <tr><td>Pages</td><td>1 GB 站点 / 100 GB 流量月</td><td>10 次构建/小时，仅静态</td></tr>
-        <tr><td>Codespaces</td><td>120 core-hours + 15 GB-month</td><td>空闲 30 分钟自动停</td></tr>
+        <tr><td>Codespaces</td><td>12 core-hours + 15 GB-month</td><td>空闲 30 分钟自动停</td></tr>
         <tr><td>仓库</td><td>无限</td><td>单文件 100 MB</td></tr>
         <tr><td>Copilot</td><td>Free 档有限次数</td><td>学生/维护者可全免</td></tr>
       </tbody>
@@ -181,70 +93,6 @@
 <script src="./data/c19.js"></script>
 <script src="./data/c20.js"></script>
 <script src="./data/c21.js"></script>
-<script>
-(function(){
-  const REPO = "https://github.com/xushan628/github-free-guide";
-  document.getElementById("repo").href = REPO;
-
-      const DATA = window.__D;
-
-
-  // ---- 数据集数量来自生成块（scripts/sync_atlas.py 写入），保证与 datasets.json 不漂移 ----
-  (function () {
-    let rows = [];
-    try { rows = JSON.parse(document.getElementById("atlas-datasets").textContent.trim() || "[]"); } catch (e) { rows = []; }
-    const el = document.getElementById("stat-datasets");
-    if (el && Array.isArray(rows) && rows.length) el.textContent = rows.length;
-  })();
-
-  const grid = document.getElementById("grid");
-  const pills = document.getElementById("pills");
-  const q = document.getElementById("q");
-  let activeCat = "全部";
-
-  const cats = ["全部", ...new Set(DATA.map(d => d.cat))];
-  cats.forEach(c => {
-    const b = document.createElement("button");
-    b.className = "pill" + (c === "全部" ? " on" : "");
-    b.textContent = c;
-    b.onclick = () => {
-      activeCat = c;
-      [...pills.children].forEach(x => x.classList.toggle("on", x.textContent === c));
-      render();
-    };
-    pills.appendChild(b);
-  });
-
-  function esc(s){ return String(s).replace(/[&<>"]/g, m => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m])); }
-
-  function render(){
-    const kw = q.value.trim().toLowerCase();
-    const rows = DATA.filter(d => {
-      if (activeCat !== "全部" && d.cat !== activeCat) return false;
-      if (!kw) return true;
-      return (d.title + d.desc + d.cat + d.tags.join(" ")).toLowerCase().includes(kw);
-    });
-    if (!rows.length){
-      grid.innerHTML = '<div class="empty">没有匹配的结果，换个关键词试试。</div>';
-      return;
-    }
-    grid.innerHTML = rows.map(d => `
-      <article class="card">
-        <span class="no">${d.no}</span>
-        <h3>${d.icon} ${esc(d.title)}</h3>
-        <p>${esc(d.desc)}</p>
-        <div class="tags">${d.tags.map(t => `<span class="tag${/MIT|ISC|OFL|免|0 元|已下载/.test(t) ? " free" : ""}">${esc(t)}</span>`).join("")}</div>
-        ${Array.isArray(d.items) && d.items.length ? `<ul class="ds">${d.items.map(it => `<li><a href="${esc(it.repo_url)}" target="_blank" rel="noopener">${esc(it.name)}</a>${it.cn?`<span class="cn">${esc(it.cn)}</span>`:""}<span class="rt"><a class="dl" href="${esc(it.dl||it.repo_url+'/releases')}" target="_blank" rel="noopener" title="${it.ver?('下载 '+esc(it.ver)):'去 Releases 页'}">下载</a><span class="lic">${esc(it.license)}</span>${it.use?`<span class="use">${esc(it.use)}</span>`:""}</span></li>`).join("")}</ul>` : ""}
-        <div class="links">${d.links.map(([t,u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`).join("")}</div>
-      </article>`).join("");
-  }
-
-  // 第 9 类由数据块生成、在第 10 类之后 push，这里按编号统一排序
-  DATA.sort((a, b) => Number(a.no) - Number(b.no));
-
-  q.addEventListener("input", render);
-  render();
-})();
-</script>
+<script src="./assets/app.js"></script>
 </body>
 </html>
