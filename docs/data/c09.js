@@ -1,7 +1,7 @@
 window.__D = window.__D || [];
 window.__D.push({ no:"9", cat:"采集", icon:"🕷️", title:"采集 / 求职 / 信息源",
       desc:"爬数据、投简历、盯订阅源 —— 注意平台条款。",
-      tags:["12 个"],
+      tags:["13 个"],
       items:[
         {name:"MediaCrawler", license:"NOASSERTION", repo_url:"https://github.com/NanmiCoder/MediaCrawler", dl:"https://github.com/NanmiCoder/MediaCrawler/releases", use:"商用请先联系作者", cn:"多平台采集"},
         {name:"Crawl4AI", license:"Apache-2.0", repo_url:"https://github.com/unclecode/crawl4ai", dl:"https://github.com/unclecode/crawl4ai/releases", use:"可商用·保留署名", cn:"LLM 爬虫"},
@@ -15,5 +15,6 @@ window.__D.push({ no:"9", cat:"采集", icon:"🕷️", title:"采集 / 求职 /
         {name:"koala73/worldmonitor", license:"AGPL-3.0", repo_url:"https://github.com/koala73/worldmonitor", use:"可商用·需开源", cn:"全球实时情报看板与MCP服务"},
         {name:"strelov1/freehire", license:"MIT", repo_url:"https://github.com/strelov1/freehire", use:"可商用·保留署名", cn:"技术职位聚合搜索引擎·MCP"},
         {name:"sansan0/TrendRadar", license:"GPL-3.0", repo_url:"https://github.com/sansan0/TrendRadar", use:"可商用·需开源", cn:"AI 舆情热点监控·多平台聚合 RSS 推送"},
+        {name:"kalil0321/reverse-api-engineer", license:"MIT", repo_url:"https://github.com/kalil0321/reverse-api-engineer", use:"可商用·保留署名", cn:"网站逆向生成类型化 API 客户端（限授权站点）"}
       ],
       links:[["仓库根目录", "https://github.com/xushan628/github-free-guide/tree/main"]] });
