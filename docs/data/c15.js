@@ -1,7 +1,7 @@
 window.__D = window.__D || [];
 window.__D.push({ no:"15", cat:"技能包", icon:"⚗️", title:"技能包 / 内容蒸馏 / 设计",
       desc:"把内容蒸馏成 skill，或直接用打包好的技能合集。",
-      tags:["34 个"],
+      tags:["37 个"],
       items:[
         {name:"宝玉技能包 baoyu-skills", license:"MIT", repo_url:"https://github.com/JimLiu/baoyu-skills", dl:"https://github.com/JimLiu/baoyu-skills/releases", use:"可商用·保留署名", cn:"22 个创作技能"},
         {name:"仓颉 cangjie-skill", license:"MIT", repo_url:"https://github.com/kangarooking/cangjie-skill", dl:"https://github.com/kangarooking/cangjie-skill/releases", use:"可商用·保留署名", cn:"书转 skill"},
@@ -39,6 +39,9 @@ window.__D.push({ no:"15", cat:"技能包", icon:"⚗️", title:"技能包 / �
         {name:"google-labs-code/design.md", license:"Apache-2.0", repo_url:"https://github.com/google-labs-code/design.md", use:"可商用·保留署名", cn:"给编码Agent的视觉身份DESIGN.md规范"},
         {name:"sickn33/agentic-awesome-skills", license:"MIT", repo_url:"https://github.com/sickn33/agentic-awesome-skills", use:"可商用·保留署名", cn:"3000+AI Agent技能清单"},
         {name:"majidmanzarpour/threejs-game-skills", license:"MIT", repo_url:"https://github.com/majidmanzarpour/threejs-game-skills", use:"可商用·保留署名", cn:"AI生成Three.js浏览器游戏技能包"},
-        {name:"video-shotcraft", license:"Apache-2.0", repo_url:"https://github.com/Vincentwei1021/video-shotcraft", use:"可商用·保留署名", cn:"AI 视频镜头配方与动效技能包"}
+        {name:"video-shotcraft", license:"Apache-2.0", repo_url:"https://github.com/Vincentwei1021/video-shotcraft", use:"可商用·保留署名", cn:"AI 视频镜头配方与动效技能包"},
+        {name:"google/skills", license:"Apache-2.0", repo_url:"https://github.com/google/skills", use:"可商用·保留署名", cn:"Google 产品官方 Agent 技能集"},
+        {name:"Jakubantalik/transitions.dev", license:"NOASSERTION", repo_url:"https://github.com/Jakubantalik/transitions.dev", use:"商用请先联系作者", cn:"66+ 转场动效 UI 技能包"},
+        {name:"0x0funky/agent-sprite-forge", license:"MIT", repo_url:"https://github.com/0x0funky/agent-sprite-forge", use:"可商用·保留署名", cn:"2D 游戏角色动作地图美术技能"}
       ],
       links:[["仓库根目录", "https://github.com/xushan628/github-free-guide/tree/main"]] });
