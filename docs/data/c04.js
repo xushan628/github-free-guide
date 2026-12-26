@@ -1,7 +1,7 @@
 window.__D = window.__D || [];
 window.__D.push({ no:"4", cat:"文档", icon:"📄", title:"文档 / 办公 / 数据",
       desc:"PDF、表格、数据库、OCR：文件不出本机就能处理完。",
-      tags:["37 个"],
+      tags:["40 个"],
       items:[
         {name:"OfficeCLI", license:"Apache-2.0", repo_url:"https://github.com/iOfficeAI/OfficeCLI", dl:"https://github.com/iOfficeAI/OfficeCLI/releases", use:"可商用·保留署名", cn:"AI 读写 Office"},
         {name:"IT-Tools", license:"GPL-3.0", repo_url:"https://github.com/CorentinTh/it-tools", dl:"https://github.com/CorentinTh/it-tools/releases", use:"可商用·需开源", cn:"前端小工具集"},
@@ -41,6 +41,9 @@ window.__D.push({ no:"4", cat:"文档", icon:"📄", title:"文档 / 办公 / �
         {name:"NocoDB", license:"NOASSERTION", repo_url:"https://github.com/nocodb/nocodb", use:"商用请先联系作者", cn:"自托管 Airtable 替代·表格数据库"},
         {name:"Outline", license:"NOASSERTION", repo_url:"https://github.com/outline/outline", use:"商用请先联系作者", cn:"团队知识库/Wiki·实时协作文档"},
         {name:"docling", license:"MIT", repo_url:"https://github.com/docling-project/docling", use:"可商用·保留署名", cn:"PDF/表格/文档解析为 AI 就绪数据"},
-        {name:"WeKnora", license:"NOASSERTION", repo_url:"https://github.com/Tencent/WeKnora", use:"商用请先联系作者", cn:"LLM 知识库 RAG·自维护 Wiki 与推理 Agent"}
+        {name:"WeKnora", license:"NOASSERTION", repo_url:"https://github.com/Tencent/WeKnora", use:"商用请先联系作者", cn:"LLM 知识库 RAG·自维护 Wiki 与推理 Agent"},
+        {name:"opendatalab/MinerU", license:"NOASSERTION", repo_url:"https://github.com/opendatalab/MinerU", use:"商用请先联系作者", cn:"PDF/Office 文档解析为 LLM 就绪数据"},
+        {name:"microsoft/graphrag", license:"MIT", repo_url:"https://github.com/microsoft/graphrag", use:"可商用·保留署名", cn:"模块化图结构 RAG 知识检索系统"},
+        {name:"reactive-resume/reactive-resume", license:"MIT", repo_url:"https://github.com/reactive-resume/reactive-resume", use:"可商用·保留署名", cn:"隐私优先开源简历生成器·可自托管"}
       ],
       links:[["仓库根目录", "https://github.com/xushan628/github-free-guide/tree/main"]] });
