@@ -1,7 +1,7 @@
 window.__D = window.__D || [];
 window.__D.push({ no:"14", cat:"自托管", icon:"🏠", title:"其他项目 / 自托管",
       desc:"一时归不了类的：影视站、ERP、股票、命盘、闲鱼自动化。",
-      tags:["46 个"],
+      tags:["47 个"],
       items:[
         {name:"LibreTV", license:"AGPL-3.0", repo_url:"https://github.com/LibreSpark/LibreTV", dl:"https://github.com/LibreSpark/LibreTV/releases", use:"可商用·需开源", cn:"自建影视站"},
         {name:"ERPNext", license:"GPL-3.0", repo_url:"https://github.com/frappe/erpnext", dl:"https://github.com/frappe/erpnext/releases", use:"可商用·需开源", cn:"开源 ERP"},
@@ -49,6 +49,7 @@ window.__D.push({ no:"14", cat:"自托管", icon:"🏠", title:"其他项目 / �
         {name:"CompanyOS", license:"NOASSERTION", repo_url:"https://github.com/kortix-ai/CompanyOS", use:"商用请先联系作者", cn:"AI 公司 OS·Agent 编排与记忆连接器"},
         {name:"rmyndharis/OpenWA", license:"MIT", repo_url:"https://github.com/rmyndharis/OpenWA", use:"可商用·保留署名", cn:"自托管 WhatsApp API 网关（遵守平台规则）"},
         {name:"FxEmbed/FxEmbed", license:"MIT", repo_url:"https://github.com/FxEmbed/FxEmbed", use:"可商用·保留署名", cn:"修复 X/Bluesky 多图视频投票嵌入"},
-        {name:"Christ9038/Ydisks-Xianyu-Helper", license:"Apache-2.0", repo_url:"https://github.com/Christ9038/Ydisks-Xianyu-Helper", use:"可商用·保留署名", cn:"闲鱼多账号自动发货回复（注意平台规则）"}
+        {name:"Christ9038/Ydisks-Xianyu-Helper", license:"Apache-2.0", repo_url:"https://github.com/Christ9038/Ydisks-Xianyu-Helper", use:"可商用·保留署名", cn:"闲鱼多账号自动发货回复（注意平台规则）"},
+        {name:"seerr-team/seerr", license:"MIT", repo_url:"https://github.com/seerr-team/seerr", use:"可商用·保留署名", cn:"自托管影视媒体请求与发现管理器"}
       ],
       links:[["仓库根目录", "https://github.com/xushan628/github-free-guide/tree/main"]] });
