@@ -1,7 +1,7 @@
 window.__D = window.__D || [];
 window.__D.push({ no:"7", cat:"桌面", icon:"🖥️", title:"桌面 / 输入 / 系统",
       desc:"输入法、剪贴板、系统精简、系统级小工具。",
-      tags:["23 个"],
+      tags:["24 个"],
       items:[
         {name:"WinUtil", license:"MIT", repo_url:"https://github.com/ChrisTitusTech/winutil", dl:"https://github.com/ChrisTitusTech/winutil/releases", use:"可商用·保留署名", cn:"Windows 一键精简"},
         {name:"Hyprland", license:"BSD-3-Clause", repo_url:"https://github.com/hyprwm/Hyprland", dl:"https://github.com/hyprwm/Hyprland/releases", use:"可商用·保留署名", cn:"平铺式桌面"},
@@ -25,6 +25,7 @@ window.__D.push({ no:"7", cat:"桌面", icon:"🖥️", title:"桌面 / 输入 /
         {name:"yq", license:"MIT", repo_url:"https://github.com/mikefarah/yq", use:"可商用·保留署名", cn:"命令行 YAML/JSON/XML 数据处理工具"},
         {name:"Gamer92000/echo-dot-assist", license:"MIT", repo_url:"https://github.com/Gamer92000/echo-dot-assist", use:"可商用·保留署名", cn:"旧版 Echo 改本地语音助手卫星"},
         {name:"HuskerMinion/techo5", license:"MIT", repo_url:"https://github.com/HuskerMinion/techo5", use:"可商用·保留署名", cn:"Echo Show/Spot 开源固件·本地语音卫星"},
-        {name:"89luca89/distrobox", license:"GPL-3.0", repo_url:"https://github.com/89luca89/distrobox", use:"可商用·需开源", cn:"终端内运行任意 Linux 发行版容器"}
+        {name:"89luca89/distrobox", license:"GPL-3.0", repo_url:"https://github.com/89luca89/distrobox", use:"可商用·需开源", cn:"终端内运行任意 Linux 发行版容器"},
+        {name:"ccch1mneyyy/dsh-TUI", license:"MIT", repo_url:"https://github.com/ccch1mneyyy/dsh-TUI", use:"可商用·保留署名", cn:"DSH 终端 TUI 插件·高性能低占用"}
       ],
       links:[["仓库根目录", "https://github.com/xushan628/github-free-guide/tree/main"]] });
