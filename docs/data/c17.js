@@ -1,9 +1,8 @@
 window.__D = window.__D || [];
 window.__D.push({ no:"17", cat:"游戏", icon:"🎮", title:"游戏 / 像素美术",
-      desc:"原神、崩铁挂机，安卓跑 Steam，像素特效 —— 先说清楚：会封号。",
-      tags:["11 个"],
+      desc:"原神、崩铁挂机，像素特效 —— 先说清楚：会封号。",
+      tags:["10 个"],
       items:[
-        {name:"DroidDeck", license:"GPL-3.0", repo_url:"https://github.com/Droid-Deck/DroidDeck", dl:"https://github.com/Droid-Deck/DroidDeck/releases", use:"可商用·需开源", cn:"安卓跑 Steam"},
         {name:"BetterGI", license:"GPL-3.0", repo_url:"https://github.com/babalae/better-genshin-impact", dl:"https://github.com/babalae/better-genshin-impact/releases", use:"可商用·需开源", cn:"原神自动化"},
         {name:"March7thAssistant", license:"GPL-3.0", repo_url:"https://github.com/moesnow/March7thAssistant", dl:"https://github.com/moesnow/March7thAssistant/releases", use:"可商用·需开源", cn:"崩铁日常自动化"},
         {name:"PixelFX", license:"MIT", repo_url:"https://github.com/patch-gg/pixelfx", dl:"https://github.com/patch-gg/pixelfx/releases", use:"可商用·保留署名", cn:"像素特效"},
