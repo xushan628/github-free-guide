@@ -1,7 +1,7 @@
 window.__D = window.__D || [];
 window.__D.push({ no:"4", cat:"文档", icon:"📄", title:"文档 / 办公 / 数据",
       desc:"PDF、表格、数据库、OCR：文件不出本机就能处理完。",
-      tags:["41 个"],
+      tags:["42 个"],
       items:[
         {name:"OfficeCLI", license:"Apache-2.0", repo_url:"https://github.com/iOfficeAI/OfficeCLI", dl:"https://github.com/iOfficeAI/OfficeCLI/releases", use:"可商用·保留署名", cn:"AI 读写 Office"},
         {name:"IT-Tools", license:"GPL-3.0", repo_url:"https://github.com/CorentinTh/it-tools", dl:"https://github.com/CorentinTh/it-tools/releases", use:"可商用·需开源", cn:"前端小工具集"},
@@ -45,6 +45,7 @@ window.__D.push({ no:"4", cat:"文档", icon:"📄", title:"文档 / 办公 / �
         {name:"opendatalab/MinerU", license:"NOASSERTION", repo_url:"https://github.com/opendatalab/MinerU", use:"商用请先联系作者", cn:"PDF/Office 文档解析为 LLM 就绪数据"},
         {name:"microsoft/graphrag", license:"MIT", repo_url:"https://github.com/microsoft/graphrag", use:"可商用·保留署名", cn:"模块化图结构 RAG 知识检索系统"},
         {name:"reactive-resume/reactive-resume", license:"MIT", repo_url:"https://github.com/reactive-resume/reactive-resume", use:"可商用·保留署名", cn:"隐私优先开源简历生成器·可自托管"},
-        {name:"gotenberg/gotenberg", license:"MIT", repo_url:"https://github.com/gotenberg/gotenberg", use:"可商用·保留署名", cn:"Docker 部署 PDF 转换 API·文档/网页转 PDF 合并签章"}
+        {name:"gotenberg/gotenberg", license:"MIT", repo_url:"https://github.com/gotenberg/gotenberg", use:"可商用·保留署名", cn:"Docker 部署 PDF 转换 API·文档/网页转 PDF 合并签章"},
+        {name:"google/langextract", license:"Apache-2.0", repo_url:"https://github.com/google/langextract", dl:"https://pypi.org/project/langextract/", use:"可商用·保留署名", cn:"LLM 从文本抽取结构化信息"}
       ],
       links:[["仓库根目录", "https://github.com/xushan628/github-free-guide/tree/main"]] });
