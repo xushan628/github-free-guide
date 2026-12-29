@@ -1,7 +1,7 @@
 window.__D = window.__D || [];
 window.__D.push({ no:"5", cat:"图像", icon:"🖼️", title:"图像 / 设计 / 视觉",
       desc:"修图、放大、抠图、做架构图，还有自托管相册。",
-      tags:["22 个"],
+      tags:["23 个"],
       items:[
         {name:"Immich", license:"AGPL-3.0", repo_url:"https://github.com/immich-app/immich", dl:"https://github.com/immich-app/immich/releases", use:"可商用·需开源", cn:"自托管相册"},
         {name:"Upscayl", license:"AGPL-3.0", repo_url:"https://github.com/upscayl/upscayl", dl:"https://github.com/upscayl/upscayl/releases", use:"可商用·需开源", cn:"图片放大"},
@@ -24,6 +24,7 @@ window.__D.push({ no:"5", cat:"图像", icon:"🖼️", title:"图像 / 设计 /
         {name:"TagStudioDev/TagStudio", license:"GPL-3.0", repo_url:"https://github.com/TagStudioDev/TagStudio", dl:"https://github.com/TagStudioDev/TagStudio/releases", use:"可商用·需开源", cn:"照片文件标签化素材库"},
         {name:"invoke-ai/InvokeAI", license:"Apache-2.0", repo_url:"https://github.com/invoke-ai/InvokeAI", dl:"https://github.com/invoke-ai/InvokeAI/releases", use:"可商用·保留署名", cn:"AI 图像视频生成创作引擎"},
         {name:"Onlook", license:"Apache-2.0", repo_url:"https://github.com/onlook-dev/onlook", use:"可商用·保留署名", cn:"AI 优先设计工具·可视搭建编辑代码"},
-        {name:"pascalorg/editor", license:"MIT", repo_url:"https://github.com/pascalorg/editor", use:"可商用·保留署名", cn:"开源 3D 建筑/BIM 设计软件·scan-to-BIM"}
+        {name:"pascalorg/editor", license:"MIT", repo_url:"https://github.com/pascalorg/editor", use:"可商用·保留署名", cn:"开源 3D 建筑/BIM 设计软件·scan-to-BIM"},
+        {name:"compressO", license:"AGPL-3.0", repo_url:"https://github.com/codeforreal1/compressO", dl:"https://github.com/codeforreal1/compressO/releases", use:"可商用·需开源", cn:"音视频图片一键压缩瘦身"}
       ],
       links:[["仓库根目录", "https://github.com/xushan628/github-free-guide/tree/main"]] });
